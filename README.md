@@ -14,4 +14,4 @@ Vào mục **Issues**, ghi bạn đã bấm gì, app hiện câu gì và số ph
 
 Kho này chỉ chứa trang tải. Bộ cài, gói ZIP và mã nguồn kèm theo giấy phép LGPL-2.1 (ClearScript, V8) nằm ở mục **Releases**. Điều khoản sử dụng hiện trong bộ cài và có trong gói ZIP.
 
-© 2026 Tác giả Chuẩn Bài. Microsoft, Windows và Word là nhãn hiệu của Microsoft. App này không do Microsoft làm ra hay bảo trợ.
+© 2027 Tác giả Chuẩn Bài. Microsoft, Windows và Word là nhãn hiệu của Microsoft. App này không do Microsoft làm ra hay bảo trợ.
