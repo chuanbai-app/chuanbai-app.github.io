@@ -77,8 +77,8 @@ Không cần tài khoản, không cần mạng để định dạng. App xử l�
 
 | File | Khi nào dùng |
 |---|---|
-| [Bộ cài, 92 MB](https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v0.9.3/ChuanBai_CaiDat_0.9.3.exe) | Nên dùng. Không cần quyền quản trị. |
-| [Gói ZIP, 92 MB](https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v0.9.3/ChuanBai_0.9.3.zip) | Không muốn cài. Giải nén cả thư mục rồi mở `ChuanBai.exe`. |
+| [Bộ cài, 92 MB](https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v1.0.0/ChuanBai_CaiDat_1.0.0.exe) | Nên dùng. Không cần quyền quản trị. |
+| [Gói ZIP, 92 MB](https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v1.0.0/ChuanBai_1.0.0.zip) | Không muốn cài. Giải nén cả thư mục rồi mở `ChuanBai.exe`. |
 
 Các bản cũ, điểm mới của từng bản và mã SHA-256 nằm ở [Releases](https://github.com/chuanbai-app/chuanbai-app.github.io/releases).
 

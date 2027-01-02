@@ -78,8 +78,8 @@ No account needed, and no internet connection needed for formatting. The app pro
 
 | File | When to use it |
 |---|---|
-| [Installer, 92 MB](https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v0.9.3/ChuanBai_CaiDat_0.9.3.exe) | Recommended. No administrator rights needed. |
-| [ZIP, 92 MB](https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v0.9.3/ChuanBai_0.9.3.zip) | If you prefer not to install. Extract the whole folder, then open `ChuanBai.exe`. |
+| [Installer, 92 MB](https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v1.0.0/ChuanBai_CaiDat_1.0.0.exe) | Recommended. No administrator rights needed. |
+| [ZIP, 92 MB](https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v1.0.0/ChuanBai_1.0.0.zip) | If you prefer not to install. Extract the whole folder, then open `ChuanBai.exe`. |
 
 Older versions, release notes and SHA-256 checksums are in [Releases](https://github.com/chuanbai-app/chuanbai-app.github.io/releases).
 
