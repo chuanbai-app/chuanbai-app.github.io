@@ -8,15 +8,30 @@
 </p>
 
 <p align="center">
-  App Windows miễn phí, chỉnh định dạng bài Word theo lời dặn của thầy cô hoặc theo Nghị định 30.
+  <b>App Windows miễn phí, chỉnh định dạng bài Word theo lời dặn của thầy cô hoặc theo Nghị định 30.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/chuanbai-app/chuanbai-app.github.io/releases/latest"><img src="https://img.shields.io/github/v/release/chuanbai-app/chuanbai-app.github.io?label=b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t&amp;color=204cbc" alt="Bản mới nhất"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20v%C3%A0%2011-2f7de1" alt="Windows 10 và 11">
+  <img src="https://img.shields.io/badge/c%E1%BA%A7n%20c%C3%B3-Microsoft%20Word-185abd" alt="Cần có Microsoft Word">
+  <img src="https://img.shields.io/badge/gi%C3%A1-mi%E1%BB%85n%20ph%C3%AD-2e9e5b" alt="Miễn phí">
+  <img src="https://img.shields.io/badge/b%C3%A0i%20c%E1%BB%A7a%20b%E1%BA%A1n-%E1%BB%9F%20l%E1%BA%A1i%20tr%C3%AAn%20m%C3%A1y-d98a00" alt="Bài của bạn ở lại trên máy">
+</p>
+
+<p align="center">
+  <a href="https://chuanbai-app.github.io/">Trang tải</a> ·
+  <a href="#tải-về">Cài đặt</a> ·
+  <a href="#ba-bước">Cách dùng</a> ·
+  <a href="#dùng-cho-bài-nào">Tính năng</a> ·
+  <a href="#quyết-định-công-văn-theo-nghị-định-30">Nghị định 30</a> ·
+  <a href="#báo-lỗi-góp-ý">Báo lỗi</a> ·
+  <a href="https://github.com/chuanbai-app/chuanbai-app.github.io/releases">Có gì mới</a> ·
+  <a href="README.en.md">English</a>
 </p>
 
 <p align="center">
   <a href="https://chuanbai-app.github.io/#tai"><img src="anh/readme_nut_tai.webp" width="230" alt="Tải Chuẩn Bài cho Windows"></a>
-</p>
-
-<p align="center">
-  <sub>Bản 0.9.3 · 92 MB · Windows 10 hoặc 11 (64-bit), cần có Microsoft Word trên máy</sub>
 </p>
 
 ## Dán lời dặn vào, xem bài đổi theo
