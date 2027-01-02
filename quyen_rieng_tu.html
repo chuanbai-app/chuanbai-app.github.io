@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quyền riêng tư · Chuẩn Bài</title>
+<meta name="description" content="Chuẩn Bài xử lý bài Word ngay trên máy bạn và không gửi bài đi đâu. Trang này nói rõ app lưu gì, ở đâu và cách xóa.">
+<link rel="icon" href="anh/logo.png">
+<style>
+@font-face{font-family:Bricolage;src:url(chu/BricolageGrotesque-Bold.woff) format("woff");font-weight:700;font-display:swap}
+:root{color-scheme:light dark;
+  --nen:light-dark(#fff,#0f1a30);--chu:light-dark(#16233d,#e8eefb);--phu:light-dark(#4b5b78,#a9b8d6);
+  --mat:light-dark(#faf8f1,#121f3c);--vien:light-dark(#cbd8f0,#2f4678);--lien:light-dark(#1f4fb0,#9cc0ff);
+  --tieu-de:Bricolage,"Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--nen);color:var(--chu);font:17px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif}
+h1,h2,p,ul,table{margin:0}
+h1,h2{font-family:var(--tieu-de);font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,60px);line-height:1.08;letter-spacing:-.035em}
+h2{font-size:27px;line-height:1.2;margin-top:52px}
+a{color:var(--lien);text-underline-offset:3px}
+:focus-visible{outline:3px solid #ffb21f;outline-offset:3px;border-radius:4px}
+.trong{max-width:760px;margin:auto;padding-inline:20px}
+header{background:var(--mat);border-bottom:1px solid var(--vien)}
+header .ten{display:inline-flex;align-items:center;gap:10px;min-height:76px;font:700 23px/1 var(--tieu-de);letter-spacing:-.6px;color:inherit;text-decoration:none}
+header .ten img{width:36px;height:36px}
+header h1{margin-top:30px}
+.tom-tat{font-size:20px;line-height:1.55;margin-top:20px;padding-bottom:46px}
+main p,main ul{margin-top:14px}
+main ul{padding-left:22px}
+main li+li{margin-top:7px}
+.bang{overflow-x:auto;margin-top:18px}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--vien)}
+tbody th{font-weight:400}
+thead th{color:var(--phu);font-weight:600;font-size:15px}
+code{font:14.5px/1.5 Consolas,Menlo,monospace;overflow-wrap:anywhere}
+footer{margin-top:64px;border-top:1px solid var(--vien);color:var(--phu);font-size:15px}
+footer .trong{padding-block:26px 48px}
+</style>
+</head>
+<body>
+<header><div class="trong">
+  <a class="ten" href="./"><img src="anh/logo.png" alt="" width="36" height="36">Chuẩn Bài</a>
+  <h1>Quyền riêng tư</h1>
+  <p class="tom-tat">Chuẩn Bài xử lý bài Word ngay trên máy bạn. App không gửi bài đi đâu, không cần tài khoản, không có quảng cáo và không theo dõi bạn.</p>
+</div></header>
+
+<main class="trong">
+  <h2>App đọc gì</h2>
+  <p>App chỉ đọc file bạn chọn: bài Word cần chỉnh, trang bìa hoặc mẫu bạn đưa vào, và yêu cầu định dạng bạn dán hoặc chọn. Bài có thể chứa tên, mã số sinh viên hay thông tin khác của bạn và của người khác. App dùng những thông tin đó để định dạng bài, không dùng vào việc khác.</p>
+
+  <h2>App lưu gì trên máy bạn</h2>
+  <div class="bang"><table>
+    <thead><tr><th>Dữ liệu</th><th>Giữ bao lâu</th></tr></thead>
+    <tbody>
+      <tr><th><b>Bản xem trước:</b> bản sao của bài, file PDF và ảnh các trang</th><td>Tự xóa khi bạn mở app, nếu hơn 30 ngày không dùng tới</td></tr>
+      <tr><th><b>Bản sao làm việc</b> khi bạn sửa trích dẫn, lỗi gõ hoặc thuật ngữ</th><td>Tới khi bạn xóa, vì đây có thể là bản duy nhất chứa phần bạn đã sửa</td></tr>
+      <tr><th><b>Mẫu đã lưu, bảng thuật ngữ</b> và chế độ đang dùng</th><td>Tới khi bạn xóa</td></tr>
+      <tr><th><b>Nhật ký lỗi:</b> thời điểm, phiên bản app và mô tả kỹ thuật của lỗi, có thể kèm đường dẫn file trên máy</th><td>Chỉ nằm trên máy bạn; file quá 256 KB thì app xóa để ghi lại từ đầu</td></tr>
+    </tbody>
+  </table></div>
+  <p>File gốc được giữ nguyên. File Word và PDF bạn bấm lưu nằm ở nơi bạn chọn.</p>
+
+  <h2>Dữ liệu nằm ở đâu và cách xóa</h2>
+  <p>Trong app, mở mục <b>Giới thiệu &amp; giấy phép</b> để xem đúng thư mục trên máy bạn. Muốn xóa hết:</p>
+  <ul>
+    <li><b>Cài bằng bộ cài:</b> gỡ app và đánh dấu ô "Xóa luôn mẫu, bảng thuật ngữ và bản xem trước". Dữ liệu nằm ở <code>%LOCALAPPDATA%\ChuanBai</code>.</li>
+    <li><b>Dùng bản ZIP:</b> xóa hai thư mục <code>data</code> và <code>runs</code> trong thư mục của app.</li>
+    <li><b>Cài từ Microsoft Store:</b> gỡ app, Windows xóa luôn dữ liệu của app.</li>
+  </ul>
+  <p>Các file Word và PDF bạn đã lưu ra ngoài không bị xóa theo.</p>
+
+  <h2>Khi nào có kết nối mạng</h2>
+  <p>App không tự kết nối mạng. Có ba trường hợp nằm ngoài app mà bạn nên biết:</p>
+  <ul>
+    <li><b>Bạn bấm "Kiểm tra bản mới":</b> trình duyệt mở trang tải của Chuẩn Bài, kèm số phiên bản bạn đang dùng. Trang này đặt trên GitHub Pages, nên GitHub nhận địa chỉ IP của bạn như mọi trang web khác. Trang không dùng cookie. Bản từ Microsoft Store không có nút này.</li>
+    <li><b>Microsoft Word:</b> app nhờ Word trên máy bạn dàn trang và xuất PDF. Word hoạt động theo thiết lập và chính sách riêng của Microsoft.</li>
+    <li><b>Windows và Microsoft Store:</b> Microsoft có thể ghi nhận lượt cài và lỗi của app theo thiết lập trên máy bạn. Với bản từ Store, người phát hành xem được số liệu tổng hợp và báo cáo lỗi mà Microsoft cung cấp.</li>
+  </ul>
+
+  <h2>Chia sẻ với người khác</h2>
+  <p>Người phát hành không nhận được bài của bạn, nên không có gì để bán hay chia sẻ. Nếu bạn viết ở trang báo lỗi trên GitHub, nội dung đó công khai. Đừng đính kèm bài thật hoặc thông tin cá nhân.</p>
+
+  <h2>Thay đổi và liên hệ</h2>
+  <p>Khi app lưu hay gửi thêm dữ liệu nào, trang này được sửa trước khi bản đó phát hành. Có câu hỏi, bạn viết ở <a href="https://github.com/chuanbai-app/chuanbai-app.github.io/issues">trang báo lỗi và góp ý</a>.</p>
+
+  <section lang="en">
+    <h2>In English</h2>
+    <p>Chuẩn Bài formats Word documents on your own PC. The app reads only the files you choose, makes no network connections of its own, and has no account, ads or tracking. Your documents are never sent to the publisher.</p>
+    <p>Previews (copies of your document, PDFs and page images) are stored locally and deleted when you open the app after more than 30 days without use. Working copies, saved templates, your term list and an error log stay on your PC until you delete them. Uninstalling the Microsoft Store version removes the app's data.</p>
+    <p>The app uses your installed copy of Microsoft Word, which follows Microsoft's own settings and privacy policy. Microsoft may give the publisher aggregated install figures and crash reports for the Store version. Questions: <a href="https://github.com/chuanbai-app/chuanbai-app.github.io/issues">GitHub issues</a> (public, so please do not attach personal documents).</p>
+  </section>
+</main>
+
+<footer><div class="trong">Cập nhật lần cuối: 02/01/2027. <a href="./">Về trang tải</a></div></footer>
+</body>
+</html>
