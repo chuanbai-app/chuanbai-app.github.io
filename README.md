@@ -1,6 +1,8 @@
 # Chuẩn Bài
 
-App Windows chỉnh định dạng bài Word theo lời dặn của thầy cô: phông, cỡ chữ, giãn dòng, lề, tiêu đề, số trang. App xử lý bài ngay trên máy, không gửi bài đi đâu.
+Bạn viết bài. Chuẩn Bài lo định dạng.
+
+Dán yêu cầu hoặc chọn mẫu để chỉnh phông chữ, giãn dòng, lề và số trang trong Word. Xem trước từng trang rồi lưu bản Word và PDF ngay trên máy. Chuẩn Bài giữ nguyên file gốc.
 
 **Tải app: https://chuanbai-app.github.io/**
 

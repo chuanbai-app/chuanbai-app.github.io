@@ -3,24 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Chuẩn Bài: chỉnh định dạng bài Word theo lời dặn của thầy cô</title>
-<meta name="description" content="App Windows miễn phí, chỉnh bài Word theo lời dặn của thầy cô: phông, cỡ chữ, giãn dòng, lề, tiêu đề, số trang. Chạy ngay trên máy, không gửi bài lên mạng.">
+<title>Chuẩn Bài – Định dạng Word miễn phí cho Windows</title>
+<meta name="description" content="Chỉnh phông, lề, giãn dòng và số trang trong Word. Làm tiểu luận, khóa luận và văn bản hành chính. Xem trước rồi lưu Word và PDF, giữ nguyên file gốc.">
 <link rel="canonical" href="https://chuanbai-app.github.io/">
 <link rel="icon" href="anh/logo.png">
-<meta name="theme-color" content="#1f4aa8">
+<meta name="theme-color" content="#faf8f1">
 <!-- Ảnh và chữ hiện ra khi gửi link qua Zalo, Messenger, Facebook -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="vi_VN">
 <meta property="og:site_name" content="Chuẩn Bài">
 <meta property="og:url" content="https://chuanbai-app.github.io/">
-<meta property="og:title" content="Thầy cô dặn sao, bài Word chỉnh vậy">
-<meta property="og:description" content="Dán lời dặn vào Chuẩn Bài, app chỉnh phông, lề, giãn dòng, tiêu đề và số trang. Miễn phí, chạy trên Windows, không gửi bài lên mạng.">
+<meta property="og:title" content="Bạn viết bài. Chuẩn Bài lo định dạng.">
+<meta property="og:description" content="Dán yêu cầu định dạng, xem trước rồi lưu Word và PDF. Miễn phí cho Windows. File gốc được giữ nguyên.">
 <meta property="og:image" content="https://chuanbai-app.github.io/anh/chia_se.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Cùng một trang bài Word trước và sau khi chỉnh định dạng">
+<meta property="og:image:alt" content="Chuẩn Bài – Định dạng Word, xem trước và lưu bản sao trên máy">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="chu/BricolageGrotesque-Bold.woff" as="font" type="font/woff" crossorigin>
+
 <style>
 @font-face{font-family:Bricolage;src:url(chu/BricolageGrotesque-Bold.woff) format("woff");font-weight:700;font-display:swap}
 :root{color-scheme:light dark;
@@ -43,56 +43,20 @@ img,svg{display:block}img{max-width:100%;height:auto}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 :focus-visible{outline:3px solid var(--vang);outline-offset:3px;border-radius:6px}
 .dai{padding:clamp(60px,8vw,116px) max(5vw,18px)}
-.trong{max-width:1280px;margin:auto}
+.trong{max-width:1192px;margin:auto}
 .lot{background:var(--lot)}
 .mo{color:var(--phu)}
 .dan-nhap{margin-top:14px;max-width:36em;color:var(--phu);font-size:18px}
 #ban{background:var(--vang);color:#1c1400;padding:14px max(5vw,18px);font-weight:600;text-align:center}#ban a{color:inherit}
 
 /* Nút */
-.nut{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 28px;min-height:58px;border-radius:14px;background:var(--vang);color:#1c1400;font-weight:700;font-size:19px;text-decoration:none;transition:background .15s,transform .15s}
-.nut:hover{background:#ffc552}.nut:active{transform:translateY(2px)}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:12px;text-decoration:none}
 .nut svg{width:22px;height:22px;flex:none}
 .nut:hover .mui-ten{animation:roi .5s var(--em)}
 @keyframes roi{0%{transform:none}45%{transform:translateY(4px)}100%{transform:none}}
 .khac-may .chi-win,html:not(.khac-may) .chi-khac{display:none!important}
 
-/* Đầu trang */
-.dau{background:radial-gradient(900px 700px at 74% 42%,#386ddc,#2558c4 45%,var(--xanh) 70%,var(--dam) 130%) var(--xanh);color:#fff;padding:20px max(5vw,18px) 0}
-.tren{display:flex;align-items:center;gap:28px;font-size:16px}
-.tren a{color:#e3ecff;text-decoration:none;padding:8px 0}.tren a:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}
-.tren .ten{display:flex;align-items:center;gap:11px;margin-right:auto;color:#fff;font:700 21px/1 var(--tieu-de);text-decoration:none}.ten img{width:42px;height:42px}
-.hai{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,3.4vw,56px);align-items:center;padding-top:14px}
-h1{font-size:clamp(38px,3.95vw,56px);line-height:1.06}
-h1 span{display:block}
-.loi>p{margin-top:20px;font-size:18.5px;max-width:29em;color:#eef4ff}
-.loi .nut{margin-top:28px}
-.loi small{display:block;margin-top:14px;font-size:15px;line-height:1.55;color:#eef4ff}.loi small a{color:#fff}
-
 /* Bàn làm việc: tờ lời dặn và trang giấy A4 đúng tỉ lệ */
-.lam{display:grid;grid-template-columns:264px var(--rong);--rong:clamp(330px,min((100svh - 196px)/1.414,30vw),448px);align-items:center;margin-bottom:-44px;position:relative}
-.ben{position:relative;z-index:2;margin-right:-22px}
-.dan{padding:18px 12px 14px 16px;color:#16233d;border-radius:4px;transform:rotate(-1.4deg);box-shadow:0 16px 36px #0a1c4a66;
-  /* giấy ô ly */
-  background:linear-gradient(#a9c6f3 1px,#0000 1px) 0 0/100% 28px,linear-gradient(90deg,#a9c6f3 1px,#0000 1px) 0 0/28px 100%,linear-gradient(#e6effc 1px,#0000 1px) 0 0/100% 7px,linear-gradient(90deg,#e6effc 1px,#0000 1px) 0 0/7px 100%,#fff}
-.dan h2{font-size:18px;letter-spacing:0;color:var(--do)}
-.dan ol{list-style:none;padding:0;margin-top:8px;display:grid;gap:3px}
-.dan button{display:grid;grid-template-columns:20px 1fr;gap:9px;width:100%;padding:6px 8px 6px 6px;border-radius:7px;text-align:left;font-size:14.5px;line-height:1.38;background:#ffffffd9;transition:background .25s,box-shadow .25s}
-.dan button:hover{background:#fff;box-shadow:0 0 0 1.5px #8fb1ea}
-.dan .dang{background:#cfe0ff;box-shadow:0 0 0 1.5px #5b8ce6}
-.dan i{width:19px;height:19px;margin-top:1px;border-radius:50%;box-shadow:inset 0 0 0 2px #8fa3c7;display:grid;place-items:center;transition:background .2s,box-shadow .2s}
-.dan i::after{content:"";width:9px;height:5px;margin-top:-2px;border:solid #fff;border-width:0 0 2.4px 2.4px;transform:rotate(-45deg) scale(0);transition:transform .25s var(--em)}
-.dan [aria-pressed=true] i{background:var(--xanh);box-shadow:none}.dan [aria-pressed=true] i::after{transform:rotate(-45deg)}
-.tu-lam{display:grid;grid-template-columns:20px 1fr;gap:9px;padding:6px 8px 6px 6px;border-radius:7px;font-size:14.5px;line-height:1.38;background:#ffffffd9;transition:background .4s}
-.tu-lam i{box-shadow:inset 0 0 0 2px #c98500}
-.tu-lam b{display:block;color:#8a5a00;font-size:13px}
-.xong .tu-lam{background:#ffe3a6}
-.khung{width:var(--rong);transform:rotate(var(--xoay,0deg));transition:transform .7s var(--em)}
-.xem{display:flex;align-items:center;gap:6px;margin:0 0 10px 34px;font-size:14px}
-.xem button{padding:6px 13px;min-height:34px;border-radius:8px;color:#e3ecff;box-shadow:inset 0 0 0 1.5px #ffffff59}
-.xem button:hover{background:#ffffff1f}
-.xem [aria-pressed=true]{background:#fff;color:var(--dam);font-weight:600;box-shadow:none}
-.xem .lai{margin-left:auto}
 .thuoc{container-type:inline-size;position:relative;height:17px;background:#c9d6ee;overflow:hidden;border-radius:3px 3px 0 0}
 .thuoc b{position:absolute;inset:0;left:calc(var(--lt,1.9)*100cqw/21);right:calc(var(--lp,1.9)*100cqw/21);background:#fff;transition:left .6s var(--em),right .6s var(--em)}
 .thuoc::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#5a6f99 0 1px,#0000 1px calc(100cqw/21)) 0 100%/100% 6px no-repeat}
@@ -120,26 +84,9 @@ h1 span{display:block}
 .phong .but.b1,.gian .but.b2,.le .but.b3,.can .but.b4,.chuong .but.b5,.so .but.b6{opacity:0}
 .ve .but path{animation:ve .45s var(--tre,0s) ease-out backwards}
 @keyframes ve{from{stroke-dashoffset:1}}
-.dau-tich{position:absolute;right:-34px;bottom:-14px;width:132px;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:0;pointer-events:none}
+.dau-tich{position:absolute;right:-18px;bottom:-14px;width:92px;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:0;pointer-events:none}
 .dau-tich path{stroke-dasharray:1;stroke-dashoffset:1}
 .xong .dau-tich{opacity:1}.xong .dau-tich path{stroke-dashoffset:0;transition:stroke-dashoffset .55s .1s var(--em)}
-.ghi{margin:16px 34px 0 12px;font-size:13px;line-height:1.45;color:#eef4ff}
-
-/* Ba bước */
-.buoc-luoi{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,4vw,60px);align-items:center;margin-top:44px}
-.buoc{list-style:none;padding:0;display:grid;gap:8px}
-.buoc button{display:grid;grid-template-columns:44px 1fr;gap:16px;width:100%;padding:16px;margin-left:-16px;border-radius:14px;text-align:left;transition:background .25s}
-.buoc button:hover,.buoc .dang{background:var(--lot)}
-.buoc b{font:700 40px/1 var(--tieu-de);color:var(--lien)}
-.buoc strong{display:block;font-size:20px;line-height:1.3}
-.buoc span span{display:block;margin-top:5px;color:var(--phu)}
-.man{position:relative;border-radius:14px;overflow:clip;box-shadow:0 0 0 1px var(--vien),0 26px 60px #16357d33}
-.man img{width:100%}
-.den{position:absolute;border-radius:10px;box-shadow:0 0 0 3px var(--vang),0 0 0 2000px #0b1a40a6;opacity:0;transition:left .6s var(--em),top .6s var(--em),width .6s var(--em),height .6s var(--em),opacity .3s}
-.cat{display:none}
-
-/* Trước và sau */
-.keo-luoi{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(28px,5vw,76px);align-items:center}
 .keo{--x:50%;position:relative;max-width:470px;width:100%;margin-inline:auto;aspect-ratio:900/1272;background:#fff;box-shadow:0 0 0 1px var(--vien),0 26px 60px #16357d33;overflow:clip;border-radius:4px}
 .keo img{position:absolute;inset:0 0 auto;width:100%}
 .keo .lop{position:absolute;inset:0;background:#fff;clip-path:inset(0 calc(100% - var(--x)) 0 0)}
@@ -149,35 +96,6 @@ h1 span{display:block}
 .keo input:focus-visible~.tay svg{outline:3px solid var(--xanh);outline-offset:3px}
 .nhan{position:absolute;top:6px;padding:3px 12px;border-radius:99px;font-size:13px;line-height:1.4;font-weight:700;pointer-events:none}
 .nhan.t{left:8px;background:var(--dam);color:#fff}.nhan.s{right:8px;background:var(--vang);color:#1c1400}
-.doi{width:100%;margin-top:28px;border-collapse:collapse;font-size:17px}
-.doi th,.doi td{padding:12px 14px 12px 0;text-align:left;vertical-align:top;border-top:1px solid var(--vien)}
-.doi thead th{border:0;padding-bottom:6px;font-size:15px;color:var(--phu)}
-.doi tbody th{font-weight:600;white-space:nowrap}.doi td:nth-child(2){color:var(--phu)}.doi td:last-child{font-weight:600}
-
-/* Hai chế độ */
-.che-do{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,5vw,72px);margin-top:48px}
-.chong{display:flex;height:196px;align-items:end;margin-bottom:26px}
-.chong figure{width:118px;flex:0 1 118px;text-align:center}
-.chong svg{width:100%;background:#fff;border-radius:3px;box-shadow:0 0 0 1px #c3d2ee,0 10px 22px #16357d29;stroke:#9db3d8;stroke-width:3;fill:none;stroke-linecap:round}
-.chong .d{stroke:#2558c4;stroke-width:5}.chong .v{stroke:#ffb21f}.chong .k{stroke-width:1.6}
-.chong figcaption{margin-top:8px;font-size:13.5px;line-height:1.2;color:var(--phu);white-space:nowrap}
-.nhieu{gap:14px}
-@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
-  .nhieu figure{animation:xoe linear both;animation-timeline:view();animation-range:entry 20% cover 38%}
-  @keyframes xoe{from{transform:translateX(calc(var(--i)*-92%)) rotate(calc(var(--i)*2.4deg - 4deg))}}
-}}
-.che-do ul{margin-top:14px;padding-left:1.15em}.che-do li{padding:3px 0}.che-do li::marker{color:var(--lien)}
-.che-do .cot{columns:2;column-gap:36px}.che-do .cot li{break-inside:avoid}
-
-/* Riêng tư */
-.rieng{background:var(--dam);color:#fff}
-.rieng .trong{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,80px);align-items:end}
-.rieng h2{font-size:clamp(36px,5.4vw,72px);line-height:1.04}
-.rieng p{color:#d3e0ff;font-size:18px}.rieng p+p{margin-top:14px}
-
-/* Tải và cài */
-.tai-luoi{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,6vw,92px);align-items:start}
-.tai-luoi .nut{margin-top:26px}
 .phu-tai{margin-top:36px;display:grid;gap:18px;font-size:16px}
 .phu-tai p{color:var(--phu)}.phu-tai a{font-weight:600}
 details{border-top:1px solid var(--vien)}
@@ -188,10 +106,6 @@ details[open]>summary::after{transform:translateY(4px) rotate(225deg)}
 details p{padding-bottom:18px;color:var(--phu);max-width:46em}
 .ma{margin-top:30px}.ma summary{font-size:16px}
 .ma code{display:block;margin-bottom:12px;font:13.5px/1.5 Consolas,Menlo,monospace;overflow-wrap:anywhere;color:var(--phu)}
-.cai{list-style:none;padding:0;margin-top:24px;display:grid;gap:26px;counter-reset:c}
-.cai li{counter-increment:c;display:grid;grid-template-columns:38px 1fr;gap:0 16px}
-.cai li::before{content:counter(c);grid-row:1/9;font:700 34px/1 var(--tieu-de);color:var(--lien)}
-.cai li>*{grid-column:2}.cai p{margin-top:5px;color:var(--phu)}.cai p b{color:var(--chu)}
 .cua-so{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px;font-size:13px;line-height:1.35}
 .cua-so>div{position:relative;padding:14px 14px 44px;border-radius:8px;background:#1f5fae;color:#fff}
 .cua-so strong{display:block;font-size:14.5px;margin-bottom:6px}
@@ -209,82 +123,480 @@ dialog h2{font-size:30px;padding-right:44px}dialog>p{margin-top:10px;color:var(-
 .dong{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center}.dong:hover{background:var(--lot)}.dong svg{width:20px}
 .cuoi{margin-top:26px;padding-top:18px;border-top:1px solid var(--vien)}
 
-.hoi{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,60px)}
-.hoi details:last-child{border-bottom:1px solid var(--vien)}
-footer{background:var(--dam);color:#d3e0ff;font-size:15px}footer p+p{margin-top:10px}footer a{color:#fff}
-
-@media(max-width:1180px){
-  .hai{grid-template-columns:1fr;padding-top:34px;gap:44px}
-  .lam{--rong:clamp(300px,48vw,448px);justify-content:center}
-  h1{font-size:clamp(38px,7.4vw,62px)}
+/* Phần đầu và điều hướng */
+@font-face{font-family:But;src:url(chu/PatrickHand.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Sach;src:url(chu/Lora.ttf) format("truetype");font-weight:400 700;font-style:italic;font-display:swap}
+.dau{padding:0 max(5vw,20px);background:var(--mat);color:var(--muc)}
+.tren{display:flex;align-items:center;gap:32px;min-height:88px;border-bottom:1px solid var(--ke);position:relative;z-index:4}
+.tren a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;font-size:15px;font-weight:600;min-height:44px}
+.tren .ten{margin-right:auto;gap:10px;font:700 26px/1 var(--tieu-de);letter-spacing:-.9px}
+.tren .ten img{width:40px;height:40px}
+.tren .di{gap:8px;border:1px solid var(--ke);padding:0 18px;border-radius:8px}
+.tren svg,.phu svg{width:18px;height:18px}
+.tren a:hover,.phu:hover{color:var(--nhan)}
+.tren .di:hover{border-color:currentColor}
+.lien-ket{display:flex;align-items:center;gap:30px}
+.mo-menu,.tren .mau-nho{display:none}
+.hai{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:3%;padding:clamp(44px,5vw,74px) 0 clamp(48px,5vw,80px)}
+h1{font-size:clamp(54px,5.65vw,80px);line-height:1.065;letter-spacing:-.045em}
+h1 em{font:italic 600 .97em/1.12 Sach,Georgia,serif;color:var(--nhan);letter-spacing:-.06em;position:relative;white-space:nowrap}
+.vet{position:absolute;left:-1%;width:104%;height:21%;bottom:-12%;fill:var(--vang);pointer-events:none}
+.loi>p{font-size:clamp(17px,1.35vw,19px);line-height:1.62;max-width:25em;margin-top:32px;color:var(--mo)}
+.hanh-dong{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:30px}
+.phu{display:inline-flex;align-items:center;gap:7px;color:inherit;font-size:16px;font-weight:600;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--ke);min-height:44px}
+.nut{background:var(--nut);color:var(--tren-nut);border-radius:9px;padding:15px 23px;font-size:17px;line-height:1.3;min-height:57px;font-weight:650;transition:transform .2s,box-shadow .2s}
+.nut:hover{background:var(--nut);transform:translateY(-2px);box-shadow:0 5px 0 #0002}
+.nut:active{transform:translateY(1px)}
+.loi small{display:block;font-size:14px;color:var(--mo);margin-top:15px;line-height:1.65}
+.loi small b{font-weight:600}
+.dia-chi{overflow-wrap:anywhere}
+.da-gui:not(:empty){display:block;font-weight:600}
+.hang{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;margin-bottom:24px;color:var(--mo)}
+.hang svg{width:19px;height:19px;color:var(--nhan)}
+.hang i{font-style:normal;color:var(--mo)}
+.hang i:before{content:"·";margin-right:10px}
+.an-tam{border-block:1px solid var(--vien);background:var(--nen)}
+.an-tam .trong{display:flex;justify-content:space-evenly;align-items:center;gap:16px;padding:26px 16px}
+.an-tam span{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:600}
+.an-tam svg{color:var(--lien);width:24px;height:24px;flex:none}
+.an-tam i{display:block;height:24px;width:1px;background:var(--vien)}
+.an-tam b{font-weight:600}
+@media(max-width:1050px){
+  .tren,.lien-ket{gap:20px}
+  .loi .nut{font-size:16px;padding-inline:18px}
+  .hanh-dong{gap:14px}
 }
 @media(max-width:860px){
-  .buoc-luoi,.keo-luoi,.che-do,.rieng .trong,.tai-luoi,.hoi{grid-template-columns:1fr}
-  .man{display:none}
-  .cat{display:block;grid-column:2;margin-top:14px;border-radius:10px;background:url(anh/app.webp) no-repeat;box-shadow:0 0 0 1px var(--vien),0 10px 24px #16357d24}
-  .keo-luoi>div:last-child{display:contents}.keo-luoi .dan-nhap{margin-top:-14px}.keo-luoi .keo{order:1}.keo-luoi .doi{order:2;margin-top:0}
+  .tren{min-height:72px;gap:14px}
+  .tren .ten{font-size:22px;gap:8px}
+  .tren .ten img{width:34px;height:34px}
+  .tren .di{font-size:14px;padding:0 12px;min-height:40px}
+  .tren .mau-lon{display:none}
+  .tren .mau-nho{display:inline-flex}
+  .mo-menu{display:grid;place-items:center;width:42px;height:42px}
+  .mo-menu svg{width:25px;height:25px}
+  .lien-ket{position:absolute;top:100%;left:0;right:0;background:var(--mat);padding:10px 20px 18px;display:none;box-shadow:0 12px 24px #0e20431c;border:1px solid var(--ke)}
+  .mo-menu[aria-expanded=true]+.lien-ket{display:grid;gap:3px}
+  .lien-ket a{padding:6px 0}
+  .hai{grid-template-columns:1fr;gap:30px;padding:38px 0 44px}
+  .loi{max-width:580px}
+  h1{font-size:clamp(46px,9vw,68px)}
+  .loi>p{margin-top:24px}
+  .loi small{font-size:14px}
+  .hang{margin-bottom:18px}
+  .hanh-dong{margin-top:24px}
+  .an-tam .trong{padding:20px;gap:10px}
+  .an-tam span{flex-direction:column;gap:7px;font-size:14px;text-align:center;flex:1;line-height:1.45}
 }
 @media(max-width:680px){
-  .tren a:not(.ten){display:none}
-  .hai{padding-top:26px}.dau{padding-bottom:52px}
-  .loi .nut,.tai-luoi .nut{width:100%}
-  .lam{grid-template-columns:1fr;--rong:100%;gap:22px;margin:0 6px}
-  .ben{margin:0}.dan{transform:rotate(-.8deg)}
-  .dan button,.tu-lam{padding-block:11px;font-size:15.5px}
-  .xem{margin-left:0}.xem button{min-height:44px;padding-inline:13px}
-  .dau-tich{right:-14px;width:104px}
-  .ghi{margin:16px 4px 0}
-  .doi{font-size:15.5px}.doi th,.doi td{padding-right:10px}
-  .nhieu{gap:7px}.chong{height:150px}.chong figcaption{font-size:12px}
-  .chong figure{flex-basis:88px}
-  .che-do .cot{columns:1}
+  .dau{padding-inline:20px}
+  .tren{gap:8px}
+  .tren .di{padding:0 10px;font-size:13px;gap:5px}
+  .tren .ten{font-size:21px}
+  .loi .nut{width:100%}
+  .loi .phu{display:none}
+  .an-tam span{font-size:13px}
+  .an-tam b{display:block;text-wrap:balance}
+  .an-tam i{height:36px}
+}
+@media(max-width:370px){.tren .di svg{display:none}.tren .ten{font-size:18px}.tren .ten img{width:29px;height:29px}.dau{padding-inline:16px}.hang{font-size:13px}}
+/* Bìa tiểu luận, xếp giấy và bút chì, co theo chiều rộng hình */
+:root{--mat:light-dark(#faf8f1,#111b32);--muc:light-dark(#14213d,#f6f6f2);--mo:light-dark(#465064,#c2cde2);--ke:light-dark(#d8d8ce,#43516b);--nhan:light-dark(#244fbd,#96b5ff);--nut:light-dark(#204cbc,#ffd05a);--tren-nut:light-dark(#fff,#172443);--dam:#172f63}
+.bia{container-type:inline-size;width:100%;max-width:580px;justify-self:center}
+.ban{position:relative;aspect-ratio:1.1;color:#162d54;isolation:isolate}
+.ban:before{content:"";position:absolute;inset:3% 3% 2% 2%;background-image:radial-gradient(#8997a862 1px,transparent 1.3px);background-size:2.4cqw 2.4cqw;mask-image:radial-gradient(ellipse,#000 45%,transparent 76%);z-index:-2}
+.bia-xanh,.bia-sau,.tap{position:absolute;width:59%;aspect-ratio:210/297;top:4%;left:21%;border-radius:.5cqw}
+.bia-xanh{background:linear-gradient(95deg,#1a419b,#1d49be 8%,#285ac5);transform:translate(-4%,0) rotate(-9deg);box-shadow:inset 1.4cqw 0 #153e9d,inset 1.55cqw 0 #5e88dc,0 2.6cqw 4cqw #1b315633}
+.bia-sau{transform:rotate(-2deg) translate(-1%,1%);background:#fffefa;box-shadow:0 .6cqw 1cqw #1e2b4c25,0 1px 1px #a1a1a1}
+.tap{transform:rotate(5.5deg) translate(3%,-1%);background:white;box-shadow:0 .2cqw .3cqw #36373745,0 1.6cqw 3.3cqw #1427412e,0 3.5cqw 6cqw #2438591a}
+.tap:before,.tap:after{content:"";position:absolute;left:99.6%;width:6.6%;height:12%;background:#ffb819;top:14%;border-radius:0 3px 3px 0;box-shadow:inset .5cqw 0 1cqw #92250025,0 .4cqw .6cqw #06102422}
+.tap:after{top:27.5%;background:#6c9ae8;height:9%}
+.mat-bia{position:absolute;inset:5.5% 7%;border:1px solid #294a86;outline:1px solid #a0b1d1;outline-offset:.58cqw;text-align:center;font-family:"Times New Roman",serif;background:linear-gradient(165deg,#fff,#fffefd)}
+.mat-bia small{display:block;font-size:1.87cqw;letter-spacing:.07em;margin-top:9%;font-weight:bold}
+.mat-bia small:after{content:"";display:block;background:currentColor;height:1px;width:12cqw;margin:1.6cqw auto 0}
+.mat-bia strong{display:block;margin-top:7.4cqw;font-size:4.35cqw;line-height:1.14}
+.mat-bia p{font-weight:bold;font-size:2.42cqw;line-height:1.4;margin-top:2.9cqw}
+.mat-bia img{position:absolute;width:83%;left:8.5%;bottom:21%}
+.mat-bia b{position:absolute;bottom:6.8%;left:0;width:100%;font-size:1.9cqw;font-weight:400}
+.mau-giay{width:100%;height:100%;object-fit:contain;object-position:top}
+.tap>[data-mau]:not([hidden]){animation:lat .23s ease-out}
+@keyframes lat{from{opacity:.55;translate:0 -6px}}
+.ghim{position:absolute;width:8%;top:-3%;left:14%;transform:rotate(-5deg);filter:drop-shadow(.26cqw .45cqw .22cqw #34260a50);overflow:visible}
+.but-chi{position:absolute;right:6%;top:26%;height:65%;width:4.2%;transform:rotate(17deg);filter:drop-shadow(.8cqw .95cqw .56cqw #42371642)}
+.viet{position:absolute;font:400 4.7cqw/1.03 But,cursive;color:var(--nhan);transform:rotate(-10deg);left:0;bottom:7%}
+.viet span{display:block;max-width:16cqw}.viet svg{width:14cqw;margin:-1cqw 0 .3cqw 5cqw}
+.chon-bia{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:20px}
+.chon-bia button{border-radius:50%;width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--ke);transition:background .2s}
+.chon-bia button:hover{background:var(--muc);color:var(--mat)}
+.chon-bia svg{width:18px;height:18px}
+.chon-bia button:first-child svg{transform:rotate(180deg)}
+.chon-bia span{display:block;min-width:146px;font-weight:600;text-align:center;font-size:14px}
+@media(max-width:860px){.bia{max-width:470px}.hai{gap:36px}.loi{justify-self:center;text-align:center}.loi>p{margin-inline:auto}.hang,.hanh-dong{justify-content:center}}
+@media(max-width:680px){.loi{text-align:left}.hang{justify-content:start}.hai{gap:28px}.chon-bia{margin-top:14px}.loi small{line-height:1.55}h1{font-size:clamp(40px,11.8vw,59px)}}
+/* Bàn học */
+main h2{color:var(--muc);font-size:clamp(39px,4.1vw,60px);letter-spacing:-.042em;line-height:1.12;text-wrap:balance}
+main h2 em{font:italic 600 .97em/1.15 Sach,Georgia,serif;color:var(--nhan);letter-spacing:-.055em}
+main h3{font:700 clamp(25px,2.25vw,33px)/1.2 var(--tieu-de);letter-spacing:-.03em}
+main .dan-nhap{line-height:1.6;margin-top:20px}
+#thu,.rieng{background:#173876;color:#fff;--muc:#fff;--nhan:#ffce62;--phu:#dae6ff}
+#thu{position:relative;isolation:isolate;padding-block:clamp(64px,6vw,92px)}
+#thu:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle,#aecaff45 1px,transparent 1.5px) 50% 50%/21px 21px;mask-image:linear-gradient(90deg,transparent 33%,black 74%,transparent)}
+.lam{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%}
+.ben{max-width:530px}
+.ben .dan-nhap{max-width:26em}
+.dan{position:relative;max-width:500px;margin:46px 0 0 5px;padding:20px 23px 20px 40px;color:#142747;background:linear-gradient(90deg,transparent 27px,#f4b4b4 27px 28px,transparent 28px),#fffdf5;box-shadow:0 4px 0 -1px #dfddcf,0 16px 32px #071e495e;transform:rotate(-1.4deg);border-radius:3px}
+.dan:before,.the-tai:before{content:"";position:absolute;top:-13px;left:40%;width:22%;height:28px;transform:rotate(4deg);background:repeating-linear-gradient(95deg,#ffdb7970 0 2px,#ffdb7959 2px 3px),#ffd566bd;clip-path:polygon(0 0,100% 0,98% 20%,100% 40%,98% 65%,100% 100%,0 100%,2% 70%,0 49%,2% 23%)}
+.dan h3{display:flex;align-items:center;justify-content:space-between;color:#1746a2;font:400 28px/1.4 But,cursive;letter-spacing:0;padding:0 8px 7px}
+#dem{font-size:23px;transform:rotate(5deg)}
+.dan ol{list-style:none;padding:0}
+.dan li{border-top:1px solid #bfd4ec}
+.dan button{display:flex;align-items:center;gap:12px;width:100%;padding:9px 8px;min-height:44px;border-radius:5px;text-align:left;font-size:16px;line-height:1.4;transition:background .25s}
+.dan button:hover,.dan .dang{background:#ffe7a4}
+.dan i{flex:none;width:18px;height:18px;border:1.7px solid #6b84b1;border-radius:4px;position:relative}
+.dan i:after{content:"";position:absolute;width:16px;height:8px;left:2px;top:-1px;border:solid #134caf;border-width:0 0 3px 3px;transform:rotate(-48deg) scale(0);transition:transform .23s var(--em)}
+.dan [aria-pressed=true] i:after{transform:rotate(-48deg)}
+.ghi{margin:24px 0 0 8px;font-size:14px;color:#d9e6ff}
+.khung{width:min(100%,clamp(360px,47vh,446px));justify-self:center}
+.to-giay{position:relative;isolation:isolate;transform:rotate(var(--xoay,0deg));transition:transform .7s var(--em)}
+.to-giay:before,.to-giay:after{content:"";position:absolute;inset:2% 0 0;background:#3a66bf;border-radius:4px;transform:rotate(-5deg);z-index:-1;border-left:8px solid #254c9b}
+.to-giay:after{background:#e5eaf5;transform:rotate(2.6deg);border:0}
+.xem,.chon-ban{display:flex;align-items:center;gap:5px;font-size:15px;font-weight:600}
+.xem{margin:0 0 24px}
+.xem button,.chon-ban button{padding:9px 14px;min-height:42px;border-radius:7px;transition:background .2s,color .2s}
+.xem button{box-shadow:inset 0 0 0 1px #b4d3ff80}
+.xem button:hover{background:#ffffff25}
+.xem button[aria-pressed=true]{background:white;color:#173876}
+.xem .lai{margin-left:auto;color:#ffda87;box-shadow:none;padding-inline:9px}
+.xem .lai:before{content:"↻";margin-right:6px}
+
+/* Hướng dẫn có đèn soi */
+#cach-dung,#che-do,#tai{background:var(--mat)}
+#cach-dung h2,#che-do h2{text-align:center;margin:0 auto clamp(36px,4vw,60px)}
+.buoc-luoi{display:grid;grid-template-columns:minmax(300px, .91fr) 1.75fr;gap:5%;align-items:center}
+.buoc{list-style:none;padding:0}
+.buoc li+li{border-top:1px solid var(--ke)}
+.buoc button{display:grid;grid-template-columns:44px 1fr;gap:18px;width:100%;padding:22px 0;text-align:left}
+.buoc b,.cai li:before{display:grid;place-items:center;border:1px solid var(--ke);width:42px;height:42px;border-radius:50%;font:700 20px/1 var(--tieu-de);color:var(--nhan);transition:background .25s,transform .25s}
+.buoc strong{display:block;font:700 21px/1.35 var(--tieu-de);letter-spacing:-.02em;margin-top:6px}
+.buoc button:hover strong,.buoc .dang strong{color:var(--nhan)}
+.buoc .dang b{background:var(--nut);color:var(--tren-nut);border-color:transparent;transform:rotate(-8deg)}
+.buoc span span{display:block;margin-top:6px;color:var(--mo);font-size:16px;line-height:1.55}
+.minh-hoa{position:relative;isolation:isolate}
+.minh-hoa:before{content:"";position:absolute;inset:-4% 1% 12%;border-radius:16px;background:light-dark(#dee8ff,#283e6d);transform:rotate(-3deg);z-index:-1}
+.man{position:relative;border-radius:10px;overflow:clip;box-shadow:0 0 0 1px #657ca559,0 20px 36px -12px #14295940}
+.man img{width:100%}
+.den{position:absolute;border-radius:6px;box-shadow:0 0 0 3px var(--vang),0 0 0 1800px #0c214165;opacity:0;transition:left .6s var(--em),top .6s var(--em),width .6s var(--em),height .6s var(--em),opacity .3s}
+.phong-to{display:flex;align-items:center;gap:7px;color:var(--nhan);font-size:15px;margin:22px auto 0;min-height:44px;font-weight:600}
+.phong-to:hover{text-decoration:underline}
+.phong-to svg{width:19px;stroke:currentColor;stroke-width:2;fill:none}
+#xem-anh{padding:0;width:fit-content;max-width:96vw;max-height:96dvh;background:#0f2344;overflow:hidden;border-radius:12px}
+#xem-anh form{height:50px}
+#xem-anh .dong{color:white;top:3px;right:6px;font-size:30px}
+#xem-anh .dong:hover{background:#324b7c}
+#xem-anh div{overflow:auto;max-height:calc(96dvh - 50px);max-width:96vw}
+#xem-anh img{max-width:none;width:1266px;height:673px}
+#xem-anh div:focus-visible{outline-offset:-4px}
+body:has(dialog[open]){overflow:hidden}
+
+/* So hai phiên bản trên cùng trang */
+#doi-chieu{background:var(--lot);padding-block:clamp(64px,6vw,88px)}
+.keo-luoi{display:grid;grid-template-columns:1fr 1.12fr;gap:0 7%;align-items:center}
+.ban-so{grid-area:1/1/3/2;justify-self:center;width:min(100%,414px)}
+.chon-ban{justify-content:center;margin-bottom:19px}
+.chon-ban button{color:var(--mo)}
+.chon-ban button:hover{color:var(--nhan)}
+.chon-ban button[aria-pressed=true]{color:var(--tren-nut);background:var(--nut)}
+.mo-ta{align-self:end}
+.mo-ta .dan-nhap{max-width:26em}
+.mo-ta em{position:relative;white-space:nowrap;isolation:isolate}
+.mo-ta em:after{content:"";position:absolute;left:-2%;right:-3%;bottom:0;height:23%;z-index:-1;background:light-dark(#ffd675,#7c5616);transform:rotate(-3deg);clip-path:polygon(0 12%,100% 0,98% 100%,1% 83%)}
+.doi{align-self:start;width:100%;margin-top:35px;border-collapse:collapse;font-size:16px;line-height:1.48}
+.doi th,.doi td{padding:15px 12px 15px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--vien)}
+.doi thead th{font-size:15px;color:var(--phu);padding-top:0}
+.doi tbody th{font-weight:600}
+.doi td:nth-child(2){color:var(--phu)}
+.doi td:last-child,.doi thead th:last-child{font-weight:600;color:var(--nhan);padding-right:0}
+.doi tbody tr{transition:background .2s}
+.doi tbody tr:hover{background:var(--nen)}
+.keo[data-bien="0"] .t,.keo[data-bien="100"] .s{visibility:hidden}
+.keo .tay{left:clamp(26px,var(--x),calc(100% - 26px));background:none}
+.keo .tay svg{margin-left:-26px}
+.keo:after{content:"";position:absolute;inset:0 auto 0 var(--x);width:4px;background:var(--vang);margin-left:-2px;pointer-events:none}
+.keo[data-bien]:after{display:none}
+.keo .tay{z-index:1}
+
+/* Hồ sơ theo loại tài liệu */
+.phan-loai{display:none}
+.san-sang .phan-loai{display:flex;gap:5px;align-items:stretch}
+.phan-loai button{background:light-dark(#e5e1d4,#1d2a40);color:var(--mo);font-weight:600;padding:16px 30px 14px;border-radius:12px 12px 0 0;transition:color .2s,background .2s}
+.phan-loai button:hover{color:var(--nhan)}
+.phan-loai button[aria-pressed=true]{background:var(--nen);color:var(--nhan);box-shadow:0 -1px var(--ke),1px 0 var(--ke),-1px 0 var(--ke);position:relative;z-index:1}
+.phan-loai button[aria-pressed=true]:before{content:"";position:absolute;inset:0 18% auto;height:4px;background:var(--vang);border-radius:0 0 3px 3px}
+.ho-so{filter:drop-shadow(0 13px 16px #1c33550b)}
+.tap-tin{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:7%;background:var(--nen);border-radius:0 18px 18px 18px;padding:clamp(38px,5vw,74px) 6%;box-shadow:0 0 0 1px var(--ke);min-height:480px}
+.tap-tin h3{font-size:clamp(27px,2.85vw,40px)}
+.tap-tin p:not(.nhan-muc){margin-top:10px;color:var(--mo)}
+.nhan-muc{color:var(--nhan);font:400 25px/1.25 But,cursive;margin-bottom:8px}
+.tap-tin ul{margin-top:20px;padding:0;list-style:none}
+.tap-tin li{display:flex;gap:12px;margin-top:9px;font-size:16px}
+.tap-tin li:before{content:"";width:12px;height:6px;border-left:2px solid var(--nhan);border-bottom:2px solid var(--nhan);transform:rotate(-48deg);margin:7px 0 0 1px;flex:none}
+.duoi-ho-so{text-align:center;margin-top:25px;font-size:15px;color:var(--phu)}
+.xep{container-type:inline-size;position:relative;width:100%;max-width:433px;aspect-ratio:1.26;margin:auto;isolation:isolate}
+.xep:before{content:"";position:absolute;background:radial-gradient(#7297ce70 1px,transparent 1.4px) 50% 50%/14px 14px;inset:-3%;mask-image:radial-gradient(ellipse,black 58%,transparent 75%)}
+.trang{position:absolute;top:5%;left:23%;width:52%;aspect-ratio:210/297;padding:6%;background:#fff;color:#1b376d;box-shadow:0 1px 3px #1836602e,0 16px 28px -10px #071e4957;border-radius:3px;transform-origin:50% 86%;transform:translateX(var(--vi-tri,0%)) rotate(var(--goc,0deg));font:700 2.8cqw/1.4 "Times New Roman",serif;text-align:center}
+.trang:first-child{--vi-tri:-24%;--goc:-12deg}
+.trang:last-child{--vi-tri:19%;--goc:8deg}
+#khoa-luan .trang:first-child{--vi-tri:-36%;--goc:-15deg}
+#khoa-luan .trang:last-child{--vi-tri:36%;--goc:15deg}
+#khoa-luan .trang:nth-child(2){top:0}
+.trang small{display:block;font-size:2cqw}
+.trang strong{display:block;font-size:4cqw;margin:8cqw 0 3cqw}
+.sach{text-align:left;font-size:2.3cqw}
+.sach i{display:block;height:.7cqw;margin:2.6cqw 0;background:#b5c7e2}
+.sach i:nth-of-type(3n){width:70%;margin-bottom:4cqw}
+.bai-tap,.luan{outline:1px solid currentColor;outline-offset:-3cqw}
+.bai-tap img{margin:6cqw auto 0;width:89%}
+.luan{background:#193c79;color:#ffd77b}
+.luan strong{margin:12cqw auto;font-size:4.4cqw}
+.cong-van small,.cong-van b,.cong-van strong{display:block;text-align:center;color:#202634}
+.cong-van strong{margin:5cqw 0 1cqw;font-size:3.4cqw}
+.cong-van b:last-child{text-align:right;font-size:2cqw}
+
+/* Dữ liệu trên máy */
+.rieng .trong{display:grid;grid-template-columns:1.12fr 1fr;gap:6%;align-items:center}
+.rieng h2 em{display:block}
+.rieng p{color:#e1ebff;max-width:31em;margin-top:18px}
+.may{width:100%;max-width:470px;justify-self:center}
+.may text{font:700 17px var(--tieu-de);stroke:none}
+
+/* Tải, hướng dẫn và câu hỏi */
+.tai-luoi,.hoi{display:grid;grid-template-columns:1fr 1.15fr;gap:8%;align-items:start}
+.the-tai{position:relative;padding:clamp(28px,3.5vw,52px);background:var(--nen);box-shadow:0 0 0 1px var(--ke),0 5px 0 -2px var(--nen),0 6px 0 -2px var(--ke),0 16px 30px #16274812;border-radius:6px}
+.the-tai:before{transform:rotate(-5deg)}
+.the-tai h2{margin-top:24px;font-size:clamp(36px,3.4vw,50px)}
+.the-tai .dan-nhap{font-size:16px;margin-top:14px}
+.the-tai .nut{width:100%;margin-top:26px}
+.the-tai .phu-tai{margin-top:24px;font-size:15px}
+.cach-cai .chon-ban{justify-content:start;margin:18px 0}
+.cach-cai>.mo{font-size:16px}
+.cai{display:grid;list-style:none;counter-reset:c;gap:24px;padding:0;margin-top:26px}
+.cai li{display:grid;grid-template-columns:32px 1fr;gap:0 16px;counter-increment:c}
+.cai li:before{content:counter(c);grid-row:1/8;width:32px;height:32px;font-size:16px;background:var(--lot);border-color:var(--vien)}
+.cai li>*{grid-column:2}
+.cai li h3{font:700 18px/1.4 var(--tieu-de);letter-spacing:-.02em;margin-top:4px}
+.cai p{color:var(--mo);font-size:16px;margin-top:6px}
+.cai p b{color:var(--chu)}
+.cua-so em{font-size:12px}
+@media(max-width:480px){dialog .cua-so{grid-template-columns:1fr}}
+.hoi{grid-template-columns:.7fr 1.3fr}
+.hoi h2 em{display:block}
+.hoi-ve{margin-top:36px;width:160px;color:var(--nhan)}
+.hoi details:last-child{border-bottom:1px solid var(--vien)}
+.hoi summary{font:700 20px/1.45 var(--tieu-de);letter-spacing:-.018em;padding:22px 44px 22px 0}
+.hoi summary:hover,.hoi details[open] summary{color:var(--nhan)}
+.hoi summary:after,.hoi summary:before{content:"";width:16px;height:2px;border:none;position:absolute;top:50%;right:10px;background:currentColor;margin:0;transform:rotate(0)}
+.hoi summary:after{transform:rotate(90deg)}
+.hoi details[open]>summary:after{transform:rotate(180deg)}
+.hoi p{padding:0 24px 24px 0}
+footer.dai{background:#102754;color:#d0dcf4;font-size:14px;padding-block:58px}
+footer a{color:white}
+.cuoi-trang,.thuong-hieu,.cuoi-trang nav{display:flex;align-items:center;gap:24px}
+.cuoi-trang{justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid #ffffff42;margin-bottom:26px;padding-bottom:28px;font-size:16px}
+.thuong-hieu{gap:10px;font:700 27px/1 var(--tieu-de);letter-spacing:-.04em}
+.cuoi-trang a{text-decoration:none}
+.cuoi-trang a:hover{color:#ffce62}
+footer p+p{margin-top:10px}
+
+/* Hiệu ứng chỉ chạy một lần khi phần tương ứng đi vào tầm nhìn */
+@media(prefers-reduced-motion:no-preference){
+  .den-trang h2{animation:xuat-hien .55s var(--em) both}
+  .den-trang .mo-ta em:after{animation:to-mau .7s .35s var(--em) both;transform-origin:left}
+  .den-trang .net-ve{animation:ve .65s .55s ease-out backwards;stroke-dasharray:1}
+  .den-trang .tep{animation:cat-tep .85s var(--em) backwards}
+  .den-trang .khien{animation:xuat-hien .48s .3s var(--em) backwards}
+  .den-trang .dan{animation:dan-giay .6s .08s var(--em) backwards}
+  .den-trang .doi tbody tr{animation:xuat-hien .45s var(--em) backwards;animation-delay:calc(var(--dong,0) * 65ms)}
+  .doi tr:nth-child(2){--dong:1}
+  .doi tr:nth-child(3){--dong:2}
+  .doi tr:nth-child(4){--dong:3}
+  .doi tr:nth-child(5){--dong:4}
+  @keyframes dan-giay{from{opacity:0;translate:0 -18px;rotate:-4deg}}
+  .den-trang .trang{animation:xoay-giay .65s var(--em) backwards}
+  .den-trang .trang:last-child{animation-delay:.09s}
+  .den-trang .tap-tin>div:last-child,.den-trang .minh-hoa,.den-trang .the-tai{animation:xuat-hien .42s var(--em) backwards}
+  details[open]>p{animation:xuat-hien .27s var(--em)}
+  @supports selector(details::details-content){
+    details::details-content{height:0;overflow:clip;transition:height .3s var(--em),content-visibility .3s allow-discrete;interpolate-size:allow-keywords}
+    details[open]::details-content{height:auto}
+  }
+  @keyframes xuat-hien{from{opacity:0;translate:0 14px}}
+  @keyframes to-mau{from{scale:0 1}}
+  @keyframes cat-tep{from{opacity:0;transform:translateY(-56px)}}
+  @keyframes xoay-giay{from{transform:translateY(10px) rotate(-2deg)}}
+}
+
+@media(max-width:1050px){
+  .dan{padding:16px 12px 16px 33px;margin-left:0}
+  .dan button{font-size:15px}
+  .tai-luoi,.hoi,.tap-tin{column-gap:5%}
   .cua-so{grid-template-columns:1fr}
+  .minh-hoa{align-self:center}
+  .the-tai{padding-inline:25px}
+}
+@media(max-width:860px){
+  .lam,.keo-luoi,.tai-luoi,.hoi,.tap-tin,.rieng .trong,.buoc-luoi{grid-template-columns:1fr;gap:36px}
+  main .trong{max-width:620px}
+  .ben,.dan,.khung,.ban-so,.the-tai{margin-inline:auto}
+  .ben{max-width:none}
+  .khung,.ban-so{width:min(94%,390px)}
+  .ban-so{grid-area:auto}
+  .mo-ta,.rieng .trong,.ben{text-align:center}
+  .ben .dan-nhap,.mo-ta .dan-nhap,.rieng p{margin-inline:auto}
+  .mo-ta br{display:none}
+  .doi{margin-top:0}
+  .dan{max-width:550px;transform:none}
+  .dan ol{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+  .dan button{height:100%}
+  .xem{margin-bottom:16px}
+  .buoc button{padding:16px 0}
+  .buoc strong{margin-top:3px}
+  .buoc span span{font-size:15px}
+  .buoc b{width:36px;height:36px}
+  .minh-hoa{margin-top:10px}
+  .tap-tin{padding:34px 7%;border-radius:0 0 15px 15px}
+  .phan-loai button{flex:1;padding:13px 6px;font-size:15px;line-height:1.3}
+  .xep{max-width:330px}
+  .may{width:74%}
+  .tai-luoi{gap:56px}
+  .the-tai{max-width:520px;padding:38px}
+  .cua-so{grid-template-columns:1fr 1fr}
+  .tieu-hoi{display:flex;align-items:center;justify-content:space-between}
+  .hoi-ve{width:25%;margin:0}
+  .cuoi-trang nav{width:100%;order:3;flex-wrap:wrap;gap:12px 24px}
+}
+@media(max-width:600px){
+  main h2{font-size:clamp(34px,9.3vw,44px)}
+  main .dan-nhap{font-size:16px;margin-top:14px}
+  .ben .dan-nhap,.mo-ta .dan-nhap{max-width:23em}
+  .dan{padding:15px 9px 9px;margin-top:32px;background:#fffdf5}
+  .dan h3{font-size:23px}
+  .dan button{font-size:14px;gap:7px;padding:6px 3px}
+  .dan i{width:15px;height:15px}
+  .dan i:after{width:13px;height:6px;left:1px}
+  .ghi{font-size:13px;margin:16px 0 0}
+  .lam{gap:22px}
+  .khung,.ban-so{width:100%}
+  .xem,.chon-ban{gap:4px;font-size:14px}
+  .xem button,.chon-ban button{padding:8px 10px;min-height:44px}
+  .xem .lai{padding-inline:3px}
+  .dau-tich{width:70px;right:-8px}
+  .to-giay:before{transform:rotate(-2.8deg)}
+  .to-giay:after{transform:rotate(2deg)}
+  .buoc button{grid-template-columns:36px 1fr;gap:12px}
+  .buoc strong{font-size:19px}
+  .doi{font-size:14px}
+  .doi th,.doi td{padding:12px 7px 12px 0}
+  .doi tbody th{width:23%}
+  .phan-loai{gap:3px}
+  .phan-loai button{font-size:14px;padding-inline:4px}
+  .phan-loai button:last-child{flex:1.32;text-wrap:balance}
+  .tap-tin{gap:25px;font-size:16px}
+  .tap-tin li,.duoi-ho-so{font-size:15px}
+  .rieng .trong{gap:25px}
+  .rieng p{font-size:16px}
+  .may{width:90%}
+  .the-tai{padding:30px 20px}
+  .the-tai h2{font-size:clamp(30px,8vw,40px)}
+  .the-tai .nut{font-size:16px;padding-inline:10px}
+  .cai li{gap:0 10px}
+  .cua-so{grid-template-columns:1fr}
+  .hoi summary{font-size:18px;padding-block:18px}
+  .hoi p{padding-right:0;font-size:16px}
+  .cuoi-trang{gap:18px;font-size:15px}
+  .thuong-hieu{font-size:22px}
+  .thuong-hieu img{width:32px}
+  .cuoi-trang nav{gap:12px 18px}
+}
+@media(max-width:370px){
+  .xem,.chon-ban,.phan-loai button{font-size:13px}
+  .xem button{padding-inline:6px}
+  .xem .lai:before{display:none}
+  .dan button{font-size:13px}
+  .cai li{grid-template-columns:26px 1fr}
+  .cai li:before{width:26px;height:26px}
+  .cua-so em{font-size:11px;padding-inline:6px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::before,::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div id="ban" role="status" hidden></div>
-<header class="dau"><div class="trong">
+<header class="dau" id="dau"><div class="trong">
   <nav class="tren" aria-label="Trong trang này">
     <a class="ten" href="#dau"><img src="anh/logo.png" alt="" width="42" height="42">Chuẩn Bài</a>
-    <a href="#cach-dung">Cách dùng</a><a href="#che-do">Hai chế độ</a><a href="#tai">Tải và cài</a><a href="#hoi">Hỏi đáp</a>
+    <button class="mo-menu" type="button" aria-label="Menu" aria-controls="lien-ket" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <div class="lien-ket" id="lien-ket">
+      <a href="#thu" class="mau-nho">Bài mẫu</a><a href="#doi-chieu" class="mau-lon">Trước và sau</a><a href="#cach-dung">Cách dùng</a><a href="#che-do">Tính năng</a><a href="#hoi">Hỏi đáp</a>
+    </div>
+    <a class="di" href="#tai">Tải và cài <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v15M6 12l6 6 6-6"/></svg></a>
   </nav>
-  <div class="hai" id="dau">
+  <div class="hai">
     <div class="loi">
-      <h1><span>Thầy cô dặn sao,</span> <span>bài Word chỉnh vậy.</span></h1>
-      <p>Dán lời dặn vào Chuẩn Bài. App chỉnh phông, cỡ chữ, giãn dòng, lề, tiêu đề và số trang, rồi cho bạn xem trước khi lưu. File gốc giữ nguyên.</p>
+      <div class="hang"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v18H3zM12 3v18M3 12h18"/></svg> Windows <i>Bản 0.9.3</i><i>92 MB</i></div>
+      <h1>Bạn viết bài. <br>Chuẩn Bài lo <br><em>định dạng.<svg class="vet" aria-hidden="true" viewBox="0 0 334 22" preserveAspectRatio="none"><path d="M2 17Q147-12 325 9Q340 12 324 15Q169 2 8 22Q-2 22 2 17"/></svg></em></h1>
+      <p>Dán yêu cầu để Chuẩn Bài căn lề, chỉnh phông chữ và đánh số trang trong Word. Xem trước từng trang rồi mới lưu.</p>
       <div class="chi-win">
-        <a class="nut tai-ve" href="https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v0.9.3/ChuanBai_CaiDat_0.9.3.exe" download><svg class="mui-ten" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Tải về cho Windows</a>
-        <small>Miễn phí. Bản 0.9.3, ngày 01/01/2027, 92 MB.<br>Cần Windows 10 hoặc 11 (64-bit) và Microsoft Word đã cài trên máy.</small>
+        <div class="hanh-dong"><a class="nut tai-ve" href="https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v0.9.3/ChuanBai_CaiDat_0.9.3.exe" download><svg class="mui-ten" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Tải miễn phí cho Windows</a><a class="phu" href="#thu">Thử trên bài mẫu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+        <small>Cần Windows 10 hoặc 11 (64-bit) và <b>Word cài trên máy</b>.</small>
       </div>
       <div class="chi-khac">
-        <button class="nut gui" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M12 15V4M7.5 8 12 3.5 16.5 8"/></svg><span class="chu-gui">Gửi link sang máy tính</span></button>
-        <small><span class="da-gui" role="status"></span>Chuẩn Bài chỉ chạy trên máy tính Windows có Microsoft Word. Gửi link này cho chính bạn qua Zalo hoặc email, hoặc gõ <b class="dia-chi">https://chuanbai-app.github.io/</b> trên máy tính.</small>
+        <div class="hanh-dong"><button class="nut gui" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M12 15V4M7.5 8 12 3.5 16.5 8"/></svg><span class="chu-gui">Chia sẻ link tải</span></button></div>
+        <small><span class="da-gui" role="status"></span>Mở <b class="dia-chi">https://chuanbai-app.github.io/</b> trên máy Windows 10 hoặc 11 (64-bit) có cài Word.</small>
       </div>
     </div>
-
-    <div class="lam" id="lam">
-      <div class="ben"><div class="dan">
-        <h2>Lời dặn của thầy cô</h2>
-        <ol>
-          <li><button type="button" aria-pressed="true" data-b="phong"><i></i><span>Font Times New Roman, cỡ&nbsp;chữ&nbsp;13.</span></button></li>
-          <li><button type="button" aria-pressed="true" data-b="gian"><i></i><span>Giãn dòng 1,5.</span></button></li>
-          <li><button type="button" aria-pressed="true" data-b="le"><i></i><span>Lề trái 3,5 cm; lề phải 2 cm; lề trên 2,5 cm; lề dưới 2,5 cm.</span></button></li>
-          <li><button type="button" aria-pressed="true" data-b="can"><i></i><span>Căn đều, thụt đầu dòng 1,27 cm.</span></button></li>
-          <li><button type="button" aria-pressed="true" data-b="chuong"><i></i><span>Chương cỡ 16, in hoa.</span></button></li>
-          <li><button type="button" aria-pressed="true" data-b="so"><i></i><span>Số trang ở giữa, cuối trang.</span></button></li>
-          <li class="tu-lam"><i></i><span>Nộp bài trước 23h Chủ nhật.<b>Câu này app nhắc bạn tự làm</b></span></li>
-        </ol>
-      </div>
-      <p class="ghi">Mô phỏng trên bài mẫu. Bấm từng câu dặn để bật hoặc tắt.</p></div>
-      <div class="khung">
-        <div class="xem">
-          <button type="button" data-xem="goc" aria-pressed="false">Bản gốc</button>
-          <button type="button" data-xem="sau" aria-pressed="true">Sau định dạng</button>
-          <button type="button" class="lai" hidden>Xem lại</button>
+<div class="bia" role="group" aria-label="Xem ba trang minh họa">
+      <div class="ban" aria-hidden="true">
+        <div class="bia-xanh"></div><div class="bia-sau"></div>
+        <div class="tap">
+          <div class="mat-bia" data-mau><small>KHOA KHOA HỌC XÃ HỘI</small><strong>TIỂU LUẬN</strong><p>THÓI QUEN ĐỌC SÁCH<br>CỦA SINH VIÊN</p><img src="anh/giang-duong.svg" alt=""><b>Thành phố Hồ Chí Minh</b></div>
+          <img class="mau-giay" data-mau hidden src="anh/truoc.webp" alt="">
+          <img class="mau-giay" data-mau hidden src="anh/sau.webp" alt="">
+          <svg class="ghim" viewBox="0 0 34 96" fill="none"><defs><linearGradient id="kim"><stop stop-color="#955109"/><stop offset=".2" stop-color="#ffd47a"/><stop offset=".47" stop-color="#be780b"/><stop offset=".8" stop-color="#ffe397"/><stop offset="1" stop-color="#ad6812"/></linearGradient></defs><path d="M3 13Q4 1 17 1T31 15V77C31 94 8 95 8 77V24C8 14 23 14 23 24V70" stroke="url(#kim)" stroke-width="4" stroke-linecap="round"/></svg>
         </div>
-        <div class="thuoc" aria-hidden="true"><b></b></div>
+        <svg class="but-chi" viewBox="0 0 24 350" preserveAspectRatio="none"><defs><linearGradient id="go"><stop stop-color="#b7824e"/><stop offset=".42" stop-color="#ffdfae"/><stop offset="1" stop-color="#ce8b51"/></linearGradient><linearGradient id="sat"><stop stop-color="#736354"/><stop offset=".3" stop-color="#fff5db"/><stop offset=".64" stop-color="#c7b38e"/><stop offset="1" stop-color="#817057"/></linearGradient></defs><rect x="1" width="22" height="28" rx="5" fill="#dc725a"/><path fill="url(#go)" d="M0 291H24V310L12 350 0 310Z"/><path d="M0 310V23H24V310Q20 303 17 310Q11 303 7 310Q4 304 0 310" fill="#ffb416"/><path d="M17 310V23H24V310Q20 303 17 310" fill="#c47711"/><path d="M0 310V23H7V310Q4 304 0 310" fill="#ffd761"/><path d="M8 336Q12 333 16 336L12 350" fill="#30303c"/><path d="M0 15H24V42H0" fill="url(#sat)"/><path stroke="#735431" d="M0 20H24M0 23H24M0 35H24M0 38H24"/></svg>
+        <div class="viet"><svg viewBox="0 0 90 70" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M9 65Q1 18 74 8M51 3Q73 4 79 8L64 27"/></svg><span>Gọn từng<br>trang!</span></div>
+      </div>
+      <div class="chon-bia"><button type="button" aria-label="Trang trước"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><span aria-live="polite">Bìa minh họa</span><button type="button" aria-label="Trang tiếp theo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+</div></header>
+<div class="an-tam"><div class="trong"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h14v11H5zM8 10V7a4 4 0 1 1 8 0v3m-4 5v2"/></svg><b>Xử lý ngay trên máy</b></span><i></i><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h13v14H7zM4 16H3V3h12v1m-5 10 2 2 5-5"/></svg><b>Giữ nguyên file gốc</b></span><i></i><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h11l5 5v13H4ZM14 3v6h6M8 13h8m-8 4h5"/></svg><b>Lưu cả Word và PDF</b></span></div></div>
+<main>
+<section class="dai" id="thu"><div class="trong lam" id="lam">
+  <div class="ben">
+    <h2>Thử chỉnh ngay trên <em>bài mẫu.</em></h2>
+    <p class="dan-nhap">Bật, tắt từng yêu cầu để xem trang Word thay đổi. Bạn không cần tải tài liệu lên.</p>
+    <div class="dan">
+      <h3>Lời dặn của thầy cô <span id="dem">6/6</span></h3>
+      <ol>
+        <li><button type="button" aria-pressed="true" data-b="phong"><i></i><span>Times New Roman, cỡ 13</span></button></li>
+        <li><button type="button" aria-pressed="true" data-b="gian"><i></i><span>Giãn dòng 1,5</span></button></li>
+        <li><button type="button" aria-pressed="true" data-b="le"><i></i><span>Lề trái 3,5 cm, phải 2 cm, trên và dưới 2,5 cm</span></button></li>
+        <li><button type="button" aria-pressed="true" data-b="can"><i></i><span>Căn đều, thụt đầu dòng 1,27 cm</span></button></li>
+        <li><button type="button" aria-pressed="true" data-b="chuong"><i></i><span>Tên chương in hoa, cỡ 16</span></button></li>
+        <li><button type="button" aria-pressed="true" data-b="so"><i></i><span>Số trang ở giữa, cuối trang</span></button></li>
+      </ol>
+    </div>
+    <p class="ghi">Bài mô phỏng <span aria-hidden="true">·</span> Chọn “Bản gốc” để bắt đầu lại.</p>
+  </div>
+  <div class="khung">
+    <div class="xem">
+      <button type="button" data-xem="goc" aria-pressed="false">Bản gốc</button>
+      <button type="button" data-xem="sau" aria-pressed="true">Sau định dạng</button>
+      <button type="button" class="lai" hidden>Xem lại</button>
+    </div>
+    <div class="to-giay">
+      <div class="thuoc" aria-hidden="true"><b></b></div>
         <div class="giay" role="img" aria-label="Trang bài mẫu tự đổi theo từng câu dặn: từ nhiều phông, nhiều kiểu căn lề thành một trang Times New Roman 13, căn đều, có số trang.">
           <div class="to phong gian le can chuong so" aria-hidden="true">
             <p class="c" style="--f0:Calibri,Carlito,sans-serif;--c0:17"><span>Chương 1. Giới thiệu</span></p>
@@ -312,37 +624,49 @@ footer{background:var(--dam);color:#d3e0ff;font-size:15px}footer p+p{margin-top:
         </div>
       </div>
     </div>
-  </div>
-</div></header>
+</div></section>
 
-<main>
 <section class="dai" id="cach-dung"><div class="trong">
-  <h2>Từ lời dặn đến file nộp trong ba bước</h2>
+  <h2>Từ file Word đến <em>bản nộp.</em></h2>
   <div class="buoc-luoi">
     <ol class="buoc">
-      <li><button type="button" data-den="1.2 1.4 31.2 8"><b>1</b><span><strong>Chọn file Word</strong><span>App mở một bản sao để làm, không sửa file của bạn.</span></span></button>
-        <div class="cat" style="aspect-ratio:405/56;background-size:312.6%;background-position:1.6% 1.3%"></div></li>
-      <li><button type="button" data-den="1.7 11.6 27.2 70"><b>2</b><span><strong>Dán lời dặn của thầy cô</strong><span>App đọc rồi điền sẵn các ô, bạn sửa được từng số. Không có lời dặn thì tự nhập.</span></span></button>
-        <div class="cat" style="aspect-ratio:350/250;background-size:361.7%;background-position:2.3% 18.4%"></div></li>
-      <li><button type="button" data-den="30.5 10.8 68.3 87.2"><b>3</b><span><strong>Xem trước, đúng thì lưu</strong><span>So bản gốc với bản đã chỉnh. App lưu file Word và PDF ngay cạnh bài gốc.</span></span></button>
-        <div class="cat" style="aspect-ratio:864/588;background-size:146.5%;background-position:96.3% 85.9%"></div></li>
+      <li><button type="button" aria-pressed="true" class="dang" data-den="1.2 1.4 31.2 8"><b>1</b><span><strong>Chọn file Word</strong><span>Chuẩn Bài tạo một bản sao để chỉnh sửa. File gốc được giữ nguyên.</span></span></button></li>
+      <li><button type="button" aria-pressed="false" data-den="1.7 11.6 27.2 70"><b>2</b><span><strong>Dán yêu cầu định dạng</strong><span>Kiểm tra các thông số đã điền sẵn. Bạn có thể sửa từng ô hoặc tự nhập từ đầu.</span></span></button></li>
+      <li><button type="button" aria-pressed="false" data-den="30.5 10.8 68.3 87.2"><b>3</b><span><strong>Xem trước và lưu</strong><span>So với bản gốc rồi bấm Lưu. Bạn sẽ có bản Word và PDF ngay cạnh file ban đầu.</span></span></button></li>
     </ol>
-    <div class="man"><img src="anh/app.webp" width="1266" height="673" loading="lazy" alt="Màn hình Cơ bản: các ô thông số bên trái, trang xem trước bên phải, nút Lưu ở góc dưới"><div class="den" aria-hidden="true"></div></div>
+    <div class="minh-hoa">
+      <div class="man">
+        <img src="anh/app.webp" width="1266" height="673" loading="lazy" alt="Cửa sổ Chuẩn Bài với thông số bên trái, trang xem trước bên phải và nút Lưu ở góc dưới">
+        <div class="den" aria-hidden="true"></div>
+      </div>
+      <button type="button" class="phong-to" aria-controls="xem-anh" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></svg>
+        Xem ảnh lớn
+      </button>
+    </div>
   </div>
 </div></section>
 
-<section class="dai lot"><div class="trong keo-luoi">
-  <div class="keo">
+<section id="doi-chieu" class="dai"><div class="trong keo-luoi">
+  <div class="mo-ta">
+    <h2>Một trang, <br><em>68 chỗ</em> đã chỉnh.</h2>
+    <p class="dan-nhap">Kéo thanh vàng để so hai phiên bản của cùng một trang. Chọn từng bản để xem trọn trang giấy.</p>
+  </div>
+  <div class="ban-so">
+    <div class="chon-ban" role="group" aria-label="Chọn cách hiển thị bài mẫu">
+      <button type="button" data-vi-tri="100" aria-pressed="false">Bản gốc</button>
+      <button type="button" data-vi-tri="50" aria-pressed="true">So sánh</button>
+      <button type="button" data-vi-tri="0" aria-pressed="false">Đã chỉnh</button>
+    </div>
+    <div class="keo">
     <img src="anh/sau.webp" width="900" height="1272" loading="lazy" alt="Trang bài mẫu sau khi chỉnh: một phông Times New Roman, căn đều, thụt đầu dòng, có số trang">
     <div class="lop"><img src="anh/truoc.webp" width="900" height="1164" loading="lazy" alt="Cùng trang đó trước khi chỉnh: nhiều phông, cỡ chữ và kiểu căn lề khác nhau, có dòng trống thừa"></div>
     <span class="nhan t">Trước</span><span class="nhan s">Sau</span>
     <input type="range" min="0" max="100" value="50" aria-label="Kéo để so trang trước và sau khi chỉnh">
     <div class="tay"><svg viewBox="0 0 28 28" fill="none" stroke="#1c1400" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 7l-7 7 7 7M18 7l7 7-7 7"/></svg></div>
   </div>
-  <div>
-    <h2>Kéo thanh vàng để so trước và sau</h2>
-    <p class="dan-nhap">Đây là bài mẫu trước khi chỉnh và trang app xuất ra. App báo đã chỉnh 68 chỗ trên trang này.</p>
-    <table class="doi">
+  </div>
+  <table class="doi">
       <thead><tr><th scope="col"><span class="mo">Mục</span></th><th scope="col">Trước</th><th scope="col">Sau</th></tr></thead>
       <tbody>
         <tr><th scope="row">Phông</th><td>Mỗi đoạn một kiểu</td><td>Times New Roman</td></tr>
@@ -352,64 +676,144 @@ footer{background:var(--dam);color:#d3e0ff;font-size:15px}footer p+p{margin-top:
         <tr><th scope="row">Số trang</th><td>Chưa có</td><td>Giữa, cuối trang</td></tr>
       </tbody>
     </table>
-  </div>
 </div></section>
 
 <section class="dai" id="che-do"><div class="trong">
-  <h2>Bài tập ngắn hay khóa luận đều làm được</h2>
-  <p class="dan-nhap">Đổi chế độ lúc nào cũng được, file và các số đã nhập đi theo.</p>
-  <div class="che-do">
-    <div>
-      <div class="chong" aria-hidden="true"><figure><svg viewBox="0 0 105 148"><path class="d" d="M16 22h48"/><path d="M24 38h65M16 47h73M16 56h73M16 65h40M24 80h65M16 89h73M16 98h73M16 107h52"/><path class="v" d="M50 134h5"/></svg><figcaption>Một bài</figcaption></figure></div>
-      <h3>Cơ bản</h3><p class="mo">Một màn hình, hợp với bài tập và tiểu luận.</p>
-      <ul><li>Phông, cỡ chữ, giãn dòng, khoảng cách đoạn</li><li>Căn lề, thụt đầu dòng, lề trang A4</li><li>Tiêu đề, dấu đầu dòng, số trang</li><li>Xóa dòng trống, thu hình rộng quá lề</li></ul>
+  <h2>Bạn đang làm <em>tài liệu gì?</em></h2>
+  <div class="ho-so">
+    <div class="phan-loai" role="group" aria-label="Chọn loại tài liệu">
+      <button type="button" aria-pressed="true" aria-controls="tieu-luan">Tiểu luận</button>
+      <button type="button" aria-pressed="false" aria-controls="khoa-luan">Khóa luận</button>
+      <button type="button" aria-pressed="false" aria-controls="hanh-chinh">Văn bản hành chính</button>
     </div>
-    <div>
-      <div class="chong nhieu" aria-hidden="true">
-        <figure style="--i:0"><svg viewBox="0 0 105 148"><path d="M28 20h49M36 29h33M36 126h33"/><path class="d" d="M20 66h65M30 78h45"/></svg><figcaption>Bìa</figcaption></figure>
-        <figure style="--i:1"><svg viewBox="0 0 105 148"><path class="d" d="M34 20h37"/><path d="M16 40h50M22 51h38M22 62h46M16 73h42M22 84h50M22 95h32M16 106h46"/><path class="v" d="M88 40h1M88 51h1M88 62h1M88 73h1M88 84h1M88 95h1M88 106h1"/></svg><figcaption>Mục lục</figcaption></figure>
-        <figure style="--i:2"><svg viewBox="0 0 105 148"><path d="M16 20h73M16 29h56"/><path class="k" d="M20 42h65v44H20zM20 76l18-17 13 12 12-9 22 19"/><path class="d" d="M34 97h37"/><path d="M16 112h73M16 121h73M16 130h38"/></svg><figcaption>Hình, bảng</figcaption></figure>
-        <figure style="--i:3"><svg viewBox="0 0 105 148"><path d="M16 20h73M16 29h73"/><path class="v" d="M34 29h16"/><path d="M16 38h48M16 56h73M16 65h73"/><path class="v" d="M66 65h14"/><path d="M16 74h73M16 83h30M16 101h73M16 110h73M16 119h52"/></svg><figcaption>Trích dẫn</figcaption></figure>
-        <figure style="--i:4"><svg viewBox="0 0 105 148"><path class="d" d="M26 20h53"/><path d="M16 40h73M28 49h56M16 64h73M28 73h40M16 88h73M28 97h58M16 112h73M28 121h34"/></svg><figcaption>Tham khảo</figcaption></figure>
+    <article class="tap-tin" id="tieu-luan">
+      <div class="xep" aria-hidden="true">
+        <div class="trang sach"><b>CHƯƠNG 1. GIỚI THIỆU</b><i></i><i></i><i></i><b>1.1. Lý do chọn đề tài</b><i></i><i></i><i></i><i></i></div>
+        <div class="trang bai-tap"><small>KHOA KHOA HỌC XÃ HỘI</small><strong>TIỂU LUẬN</strong><b>THÓI QUEN ĐỌC SÁCH<br>CỦA SINH VIÊN</b><img src="anh/giang-duong.svg" alt=""></div>
       </div>
-      <h3>Nâng cao</h3><p class="mo">Đủ phần của một bài dài, cho báo cáo và khóa luận.</p>
-      <ul class="cot"><li>Mẫu yêu cầu có sẵn, lưu được mẫu riêng</li><li>Bìa, mục lục, danh mục viết tắt</li><li>Trích dẫn APA, IEEE và danh mục tham khảo</li><li>Chú thích hình, bảng và đánh số công thức</li><li>Tìm lỗi gõ và từ bị lặp</li><li>Danh sách lỗi cần xem trước khi nộp</li></ul>
-    </div>
+      <div><p class="nhan-muc">Chế độ Cơ bản</p><h3>Bài tập và tiểu luận</h3>
+        <p>Chỉnh những thông số thường gặp ngay trên một màn hình.</p>
+        <ul>
+          <li>Phông, cỡ chữ, giãn dòng và khoảng cách đoạn</li>
+          <li>Căn lề, thụt đầu dòng và lề trang A4</li>
+          <li>Tiêu đề, dấu đầu dòng và số trang</li>
+          <li>Xóa dòng trống, thu nhỏ ảnh tràn lề</li>
+        </ul>
+      </div>
+    </article>
+    <article class="tap-tin" id="khoa-luan">
+      <div class="xep" aria-hidden="true">
+        <div class="trang sach"><b>MỤC LỤC</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="trang sach"><b>CHƯƠNG 3. KẾT QUẢ</b><i></i><i></i><svg viewBox="0 0 160 84"><path d="M5 4v74h152" fill="none" stroke="#304778"/><path fill="#3060bc" d="M14 77V50h17v27m18 0V27h17v50m18 0V38h17v39m18 0V9h17v68"/><path fill="#ffb41e" d="M31 77V65h10v12m25 0V57h10v20m25 0V46h10v31m25 0V26h10v51"/></svg><b>Hình 3.1. Kết quả khảo sát</b><i></i><i></i></div>
+        <div class="trang luan"><small>KHOA KHOA HỌC XÃ HỘI</small><strong>KHÓA LUẬN<br>TỐT NGHIỆP</strong><b>NGUYỄN MINH AN</b></div>
+      </div>
+      <div><p class="nhan-muc">Chế độ Nâng cao</p><h3>Báo cáo và khóa luận</h3>
+        <p>Chọn mẫu có sẵn hoặc lưu yêu cầu riêng của khoa để dùng lại.</p>
+        <ul>
+          <li>Bìa, mục lục và danh mục viết tắt</li>
+          <li>Trích dẫn APA, IEEE và danh mục tham khảo</li>
+          <li>Chú thích hình, bảng và đánh số công thức</li>
+          <li>Tìm lỗi gõ, từ lặp và các chỗ cần xem trước khi nộp</li>
+        </ul>
+      </div>
+    </article>
+    <article class="tap-tin" id="hanh-chinh">
+      <div class="xep" aria-hidden="true">
+        <div class="trang sach"><b>KẾ HOẠCH</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="trang sach cong-van"><small>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM<br>Độc lập – Tự do – Hạnh phúc</small><strong>THÔNG BÁO</strong><b>Về lịch sinh hoạt chuyên môn</b><i></i><i></i><i></i><i></i><i></i><b>TRƯỞNG PHÒNG</b></div>
+      </div>
+      <div><p class="nhan-muc">Mẫu Nghị định 30</p><h3>Văn bản hành chính</h3>
+        <p>Dùng cho công văn, quyết định, tờ trình, kế hoạch và thông báo ở cả hai chế độ.</p>
+        <ul>
+          <li>Nhận diện và định dạng theo từng loại dòng</li>
+          <li>Chỉnh phông, lề, giãn dòng và số trang</li>
+          <li>Nhắc bạn kiểm tra số, ngày ban hành và dấu câu</li>
+          <li>Giữ nguyên nội dung đã soạn</li>
+        </ul>
+      </div>
+    </article>
   </div>
+  <p class="duoi-ho-so">Bạn có thể đổi giữa Cơ bản và Nâng cao mà vẫn giữ file và các thông số đã nhập.</p>
 </div></section>
 
 <section class="dai rieng"><div class="trong">
-  <h2>Bài của bạn ở&nbsp;lại trên máy bạn</h2>
-  <div><p>App không cần tài khoản, không tự kết nối mạng và không gửi bài đi đâu.</p><p>Mọi chỉnh sửa nằm trên bản sao. Bản xem trước được giữ trong máy và tự xóa khi quá 30 ngày không dùng.</p></div>
+  <div>
+    <h2>Tài liệu ở lại <em>trên máy bạn.</em></h2>
+    <p>Không cần tài khoản hay kết nối mạng để định dạng. Chuẩn Bài làm việc trên bản sao và không gửi bài của bạn lên mạng.</p>
+    <p>Bản xem trước được lưu trên máy và tự xóa sau hơn 30 ngày không sử dụng.</p>
+  </div>
+  <svg class="may" aria-hidden="true" viewBox="0 0 470 285" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <defs>
+      <pattern id="soc" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#86b2ff" stroke-width="1.6"/></pattern>
+      <g id="sao" stroke="#ffcb55" stroke-width="3"><path d="M0 10h20M10 0v20"/></g>
+    </defs>
+    <ellipse cx="233" cy="247" rx="208" ry="12" fill="#081c4b" opacity=".5"/>
+    <circle cx="235" cy="141" r="127" fill="url(#soc)" opacity=".6"/>
+    <g stroke="#b2cbff" stroke-width="2.5">
+      <rect x="77" y="45" width="310" height="184" rx="12" fill="#193b83"/>
+      <rect x="87" y="55" width="290" height="161" rx="5" fill="#f6f5ed"/>
+      <path d="M77 226h310l42 12v3q0 6-14 6H49q-14 0-14-6v-3z" fill="#7a9fe2"/>
+      <path d="M35 238l42-12h310l42 12H35" fill="#f0f5ff"/>
+      <path d="M191 226h82l6 6h-94z" fill="#83a8ec"/>
+    </g>
+    <path d="M148 111v78h163v-66h-80l-13-12z" fill="#e99110" stroke="#b66c03" stroke-width="2"/>
+    <g class="tep">
+      <g transform="rotate(-12 211 130)">
+        <rect x="170" y="73" width="70" height="96" rx="4" fill="white" stroke="#1745a8" stroke-width="2.4"/>
+        <path d="M181 113h47m-47 9h47m-47 9h28" stroke="#c2d2f5" stroke-width="3"/>
+        <text x="180" y="99" fill="#184ab3">Word</text>
+      </g>
+      <g transform="rotate(12 251 135)">
+        <rect x="220" y="79" width="70" height="96" rx="4" fill="white" stroke="#b94f50" stroke-width="2.4"/>
+        <path d="M231 119h47m-47 9h47m-47 9h30" stroke="#edd4d4" stroke-width="3"/>
+        <text x="231" y="105" fill="#c34240">PDF</text>
+      </g>
+    </g>
+    <path d="M150 189l-9-56h179l-9 56z" fill="#ffc341" stroke="#ad6600" stroke-width="2"/>
+    <path d="M151 139h155" stroke="#fff2be" stroke-width="3"/>
+    <g class="khien">
+      <path d="M361 121q21 17 53 19 4 68-53 92-57-24-53-92 32-2 53-19Z" fill="#234eb1" stroke="#e7f0ff" stroke-width="4"/>
+      <path d="M361 133q18 13 43 16 0 50-43 72-43-22-43-72 25-3 43-16Z" stroke="#97bcff" stroke-width="2"/>
+      <path class="net-ve" d="M339 174l15 15 30-33" stroke="#ffd05c" stroke-width="9" pathLength="1"/>
+    </g>
+    <use href="#sao" x="48" y="94"/><use href="#sao" x="402" y="60"/>
+    <path d="M36 147l20 7m-32 13h24m-13 23 21-9m350-82 17-9m-1 22 19-3" stroke="#a2c3ff" stroke-width="3"/>
+  </svg>
 </div></section>
 
 <section class="dai" id="tai"><div class="trong tai-luoi">
-  <div>
-    <h2>Tải và cài</h2>
+  <div class="the-tai">
+    <img src="anh/logo.png" alt="" width="62" height="62">
+    <h2>Tải <em>Chuẩn Bài</em></h2>
+    <p class="dan-nhap">Bản 0.9.3 · 01/01/2027<br>Windows 10 hoặc 11 (64-bit), có cài Microsoft Word.</p>
     <div class="chi-win">
       <p class="dan-nhap">Bộ cài tạo sẵn biểu tượng trong menu Start và không cần quyền quản trị.</p>
-      <a class="nut tai-ve" href="https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v0.9.3/ChuanBai_CaiDat_0.9.3.exe" download><svg class="mui-ten" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Tải bộ cài, 92 MB</a>
+      <a class="nut tai-ve" href="https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v0.9.3/ChuanBai_CaiDat_0.9.3.exe" download><svg class="mui-ten" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Tải bộ cài · 92 MB</a>
     </div>
     <div class="chi-khac">
-      <p class="dan-nhap">Bạn đang mở trang trên máy không dùng Windows, nên file tải về đây sẽ không chạy được.</p>
-      <button class="nut gui" type="button"><span class="chu-gui">Gửi link sang máy tính</span></button>
+      <p class="dan-nhap">Dùng link này để mở trang tải trên máy tính Windows.</p>
+      <button class="nut gui" type="button"><span class="chu-gui">Chia sẻ link tải</span></button>
       <p class="dan-nhap da-gui" role="status"></p>
     </div>
     <div class="phu-tai">
       <p class="chi-khac"><a href="https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v0.9.3/ChuanBai_CaiDat_0.9.3.exe" download>Vẫn tải bộ cài về máy này</a>, 92 MB, để chép sang máy Windows.</p>
       <p><a class="tai-ve" data-loai="zip" href="https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v0.9.3/ChuanBai_0.9.3.zip" download>Gói ZIP không cần cài</a>, 92 MB. Giải nén cả thư mục rồi mở ChuanBai.exe.</p>
-      <p><a href="https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v0.9.3/ChuanBai_MaNguon_ClearScript-7.5.1.1_V8-14.7.173.23.zip" download>Mã nguồn bộ chạy trích dẫn</a>, 211 MB. Không cần để dùng app. Dành cho người muốn sửa và dựng lại ClearScript, V8, vì trong đó có phần theo giấy phép LGPL-2.1.</p>
+      <p><a href="https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v0.9.3/ChuanBai_MaNguon_ClearScript-7.5.1.1_V8-14.7.173.23.zip" download>Mã nguồn bộ chạy trích dẫn</a> · 211 MB. Chỉ cần khi dựng lại ClearScript và V8 theo giấy phép LGPL-2.1.</p>
     </div>
     <details class="ma"><summary>Kiểm tra file tải về bằng SHA-256</summary>
       <p>Mở PowerShell, gõ <b>Get-FileHash</b> kèm đường dẫn file, rồi so với dãy dưới đây.</p>
       <b>Bộ cài</b><code>bbf26f1ff6a18c64117c2c129ea15ab31916b67d0c0e3b9cc513a34d21da8e2d</code><b>Gói ZIP</b><code>3e71d290ccbd21107c3795d8dd307093d6d449bb03aa45ebed2adb78b3b81fc7</code><b>Mã nguồn</b><code>8e3c0047c20bbebd43e4567a908680b862fc38edc2a8d99b998e859cde5b7b40</code>
     </details>
   </div>
-  <div>
-    <h3>Lúc cài, bạn có thể gặp hai lần nhắc</h3>
-    <p class="mo">App còn mới và chưa có chữ ký số, nên trình duyệt và Windows sẽ hỏi lại cho chắc. Chỉ bấm tiếp khi bạn tải từ đúng trang này.</p>
+  <div class="cach-cai" data-loai="exe">
+    <h3>Cài đặt trên Windows</h3>
+    <div class="chon-ban" role="group" aria-label="Hướng dẫn theo loại file">
+      <button type="button" aria-pressed="true" data-goi="exe">Bộ cài .exe</button>
+      <button type="button" aria-pressed="false" data-goi="zip">Gói .zip</button>
+    </div>
+    <p class="mo">Chuẩn Bài chưa có chữ ký số. Nếu trình duyệt hoặc Windows cảnh báo, hãy kiểm tra nguồn tải và mã SHA-256 trước khi tiếp tục.</p>
     <ol class="cai" id="huong-dan">
-      <li><h3>Trình duyệt hỏi có giữ file không</h3><p>Mở danh sách tải xuống, chọn <b>Keep</b> (Giữ). Trên Edge: bấm dấu ba chấm cạnh file, chọn <b>Keep</b>, rồi <b>Show more</b>, <b>Keep anyway</b>.</p></li>
+      <li><h3>Nếu trình duyệt hỏi có giữ file không</h3><p>Mở danh sách tải xuống, chọn <b>Keep</b> (Giữ). Trên Edge: bấm dấu ba chấm cạnh file, chọn <b>Keep</b>, rồi <b>Show more</b>, <b>Keep anyway</b>.</p></li>
       <li class="chi-zip"><h3>Giải nén cả thư mục</h3><p>Bấm chuột phải vào file ZIP, chọn <b>Extract All</b>, rồi mở <b>ChuanBai.exe</b> trong thư mục vừa giải nén.</p></li>
       <li><h3>Windows hiện “Windows protected your PC”</h3><p>Bấm <b>More info</b>, rồi bấm <b>Run anyway</b>.</p>
         <div class="cua-so" aria-hidden="true">
@@ -422,14 +826,23 @@ footer{background:var(--dam);color:#d3e0ff;font-size:15px}footer p+p{margin-top:
 </div></section>
 
 <section class="dai lot" id="hoi"><div class="trong hoi">
-  <h2>Câu hỏi thường gặp</h2>
+  <div class="tieu-hoi">
+    <h2>Câu hỏi <em>thường gặp.</em></h2>
+    <svg aria-hidden="true" class="hoi-ve" viewBox="0 0 183 121" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M85 52q5-17 53-11 42 4 37 34-1 14-20 20l2 18-22-15Q80 96 85 52Z" fill="#ffca57"/>
+      <path d="M103 64l51 6m-50 7 31 4" stroke="#805329"/>
+      <path d="M9 46Q4 13 54 9q59-6 60 32 2 31-55 36l-21 21 1-22Q9 73 9 46Z" fill="var(--nen)"/>
+      <path class="net-ve" pathLength="1" d="M47 36c1-17 28-19 28-3 0 10-15 8-14 16m0 11h1" stroke-width="5"/>
+      <path d="M119 20l10-13m-3 21 14-4"/>
+    </svg>
+  </div>
   <div>
     <details open><summary>Bài của tôi có bị gửi lên mạng không?</summary><p>Không. App xử lý bài ngay trên máy. Khi bạn bấm “Kiểm tra bản mới”, trình duyệt mở trang này kèm số phiên bản app, không kèm gì về bài.</p></details>
     <details><summary>Chỉnh xong có chắc đúng quy định của trường không?</summary><p>App làm theo các số bạn nhập và báo những chỗ nó chưa làm được. Bạn vẫn cần tự xem lại bài trước khi nộp.</p></details>
     <details><summary>Có làm được công văn, quyết định không?</summary><p>Được. Khi bạn mở văn bản hành chính, app mời dùng mẫu theo Nghị định 30/2020/NĐ-CP. App chỉnh định dạng và nhắc những chỗ nên xem lại, không tự sửa chữ trong văn bản.</p></details>
     <details><summary>Máy không có Word thì dùng được không?</summary><p>Chưa. App cần Microsoft Word bản cài trên máy để tính số trang và tạo PDF. Word trên trình duyệt không thay được.</p></details>
     <details><summary>Có bản cho Mac hoặc điện thoại không?</summary><p>Chưa có. App chỉ chạy trên Windows 10 và 11, loại 64-bit.</p></details>
-    <details><summary>Windows chặn hẳn, không có nút Run anyway?</summary><p>Có thể máy đang bật Smart App Control của Windows 11. Tính năng này chặn app chưa có chữ ký số và không cho bỏ qua riêng từng app, nên hiện Chuẩn Bài chưa chạy được trên máy đó. Bạn không nên tắt lớp bảo vệ này chỉ để cài app; hãy dùng một máy khác.</p></details>
+    <details><summary>Windows chặn hẳn, không có nút Run anyway?</summary><p>Có thể máy đang bật Smart App Control của Windows 11. Tính năng này chặn app chưa có chữ ký số và không cho bỏ qua riêng từng app, nên Chuẩn Bài chưa chạy được trên máy đó. Hãy dùng một máy khác và giữ nguyên lớp bảo vệ này.</p></details>
     <details><summary>Cập nhật bản mới có mất dữ liệu không?</summary><p>Không. Bạn chạy bộ cài mới đè lên bản cũ. Mẫu, bảng thuật ngữ và các bài đã lưu được giữ nguyên.</p></details>
     <details><summary>Gỡ app thế nào?</summary><p>Vào Settings, chọn Apps, tìm “Chuẩn Bài” rồi gỡ. Các file Word và PDF bạn đã lưu không bị xóa.</p></details>
   </div>
@@ -437,17 +850,27 @@ footer{background:var(--dam);color:#d3e0ff;font-size:15px}footer p+p{margin-top:
 </main>
 
 <footer class="dai"><div class="trong">
+  <div class="cuoi-trang">
+    <a class="thuong-hieu" href="#dau"><img src="anh/logo.png" alt="" width="42" height="42">Chuẩn Bài</a>
+    <nav aria-label="Cuối trang"><a href="#thu">Bài mẫu</a><a href="#cach-dung">Cách dùng</a><a href="#che-do">Tính năng</a><a href="#tai">Tải và cài</a></nav>
+    <a class="ve-dau" href="#dau">Về đầu trang ↑</a>
+  </div>
   <p>© 2027 Tác giả Chuẩn Bài.</p>
   <p>Gặp lỗi hoặc có góp ý: <a href="https://github.com/chuanbai-app/chuanbai-app.github.io/issues">viết ở trang báo lỗi</a> (cần tài khoản GitHub). Ai cũng xem được trang đó, nên đừng đính kèm bài thật của bạn.</p>
   <p>Microsoft, Windows và Word là nhãn hiệu của Microsoft. App này không do Microsoft làm ra hay bảo trợ. Phần mềm của bên khác đi kèm và giấy phép của chúng được liệt kê trong app, mục Giới thiệu &amp; giấy phép.</p>
-  <p>Trang này không dùng cookie và không theo dõi người xem. Bài trong ảnh là bài mẫu. Phông tiêu đề là Bricolage Grotesque, theo <a href="chu/OFL.txt">giấy phép OFL</a>.</p>
+  <p>Trang này không dùng cookie và không theo dõi người xem. Bài trong ảnh là bài mẫu. Phông chữ theo giấy phép OFL gồm <a href="chu/OFL.txt">Bricolage Grotesque</a>, <a href="chu/Lora-OFL.txt">Lora</a> và <a href="chu/PatrickHand-OFL.txt">Patrick Hand</a>.</p>
 </div></footer>
 
 <dialog id="hop" aria-labelledby="hop-ten">
   <button class="dong" type="button" aria-label="Đóng"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16"/></svg></button>
-  <h2 id="hop-ten">Đang tải Chuẩn Bài</h2>
-  <p>File sẽ nằm trong thư mục Tải xuống (Downloads). App chưa có chữ ký số nên bạn có thể được hỏi lại hai lần.</p>
+  <h2 id="hop-ten">Hướng dẫn sau khi tải</h2>
+  <p>Tìm file trong mục Tải xuống của trình duyệt. Chuẩn Bài chưa có chữ ký số. Hãy kiểm tra nguồn tải và mã SHA-256 trước khi tiếp tục.</p>
   <p class="cuoi">Chưa thấy file? <a class="tai-lai" href="https://github.com/chuanbai-app/chuanbai-app.github.io/releases/download/v0.9.3/ChuanBai_CaiDat_0.9.3.exe" download>Tải lại</a></p>
+</dialog>
+
+<dialog id="xem-anh" aria-label="Ảnh chụp ứng dụng">
+  <form method="dialog"><button class="dong" aria-label="Đóng ảnh">×</button></form>
+  <div tabindex="0" aria-label="Cuộn để xem toàn ảnh"><img src="anh/app.webp" width="1266" height="673" loading="lazy" alt="Ảnh phóng to giao diện Chuẩn Bài"></div>
 </dialog>
 
 <script>
@@ -455,7 +878,37 @@ footer{background:var(--dam);color:#d3e0ff;font-size:15px}footer p+p{margin-top:
   const $ = (s, o = document) => o.querySelector(s), $$ = (s, o = document) => [...o.querySelectorAll(s)];
   const it = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const ngu = ms => new Promise(r => setTimeout(r, ms));
-  const khiThay = (o, lam, phan = .5) => { const m = new IntersectionObserver(e => { if (e.some(x => x.isIntersecting)) { m.disconnect(); lam(); } }, { threshold: phan }); m.observe(o); };
+  const khiThay = (o, lam, phan = .5) => {
+    if (!('IntersectionObserver' in window)) return;
+    const m = new IntersectionObserver(e => {
+      if (e.some(x => x.isIntersecting && x.intersectionRatio >= phan)) {
+        m.disconnect();
+        lam();
+      }
+    }, { threshold: phan });
+    m.observe(o);
+  };
+
+  // Điều hướng trên màn hình nhỏ
+  const menu = $('.mo-menu');
+  const mo = bat => menu.setAttribute('aria-expanded', String(bat));
+  menu.addEventListener('click', () => mo(menu.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('click', e => { if (!menu.contains(e.target)) mo(false); });
+  document.addEventListener('focusin', e => { if (!e.target.closest('.tren')) mo(false); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') { mo(false); menu.focus(); }
+  });
+  // Trang bìa chỉ minh họa. Hai trang tiếp theo là ảnh của cùng một bài mẫu.
+  {
+    const trang = $$('[data-mau]'), ten = ['Bìa minh họa','Bài mẫu · Trước','Bài mẫu · Sau'];
+    let hien = 0;
+    $$('.chon-bia button').forEach((n,i) => n.addEventListener('click', () => {
+      hien = (hien + (i ? 1 : -1) + trang.length) % trang.length;
+      trang.forEach((t,j) => t.hidden = j !== hien);
+      $('.chon-bia span').textContent = ten[hien];
+      $('.viet span').textContent = ['Gọn từng trang!', 'Bản gốc', 'Đã định dạng'][hien];
+    }));
+  }
 
   // App mở trang này với ?ban=<số phiên bản đang dùng>.
   {
@@ -478,9 +931,9 @@ footer{background:var(--dam);color:#d3e0ff;font-size:15px}footer p+p{margin-top:
     document.documentElement.classList.add('khac-may');
     const trang = 'https://chuanbai-app.github.io/', diDong = matchMedia('(pointer: coarse)').matches, gui = diDong && navigator.share;
     $$('.dia-chi').forEach(o => o.textContent = trang.replace(/^https?:\/\/|\/$/g, ''));
-    if (!gui) $$('.chu-gui').forEach(o => o.textContent = 'Sao chép link trang này');
+    if (!gui) $$('.chu-gui').forEach(o => o.textContent = 'Sao chép link tải');
     $$('.gui').forEach(n => n.addEventListener('click', async () => {
-      const bao = $('.da-gui', n.parentNode);
+      const bao = $('.da-gui', n.closest('.chi-khac'));
       try {
         if (gui) await navigator.share({ title: 'Chuẩn Bài', url: trang });
         else { await navigator.clipboard.writeText(trang); bao.textContent = 'Đã sao chép link. '; }
@@ -512,6 +965,7 @@ footer{background:var(--dam);color:#d3e0ff;font-size:15px}footer p+p{margin-top:
     const co = b => to.classList.contains(b);
     const veTrangThai = () => {
       const so = ten.filter(co).length;
+      $('#dem').textContent = so + '/' + ten.length;
       cau.forEach(c => c.setAttribute('aria-pressed', co(c.dataset.b)));
       xem.forEach(x => x.setAttribute('aria-pressed', x.dataset.xem === (so === ten.length ? 'sau' : so ? '' : 'goc')));
       lam.classList.toggle('xong', so === ten.length);
@@ -531,15 +985,14 @@ footer{background:var(--dam);color:#d3e0ff;font-size:15px}footer p+p{margin-top:
       });
     };
     const boi = (b, tu, den, dai) => { if (chon[b]) $$(chon[b], to).forEach(p => { const s = $('span', p); if (s) s.animate({ backgroundSize: [`${tu}% 100%`, `${den}% 100%`] }, { duration: dai, fill: 'forwards', easing: 'ease-out' }); }); };
-    const motBuoc = async (b, bat, l) => {
+    const motBuoc = async (b, l) => {
       const n = cau.find(c => c.dataset.b === b);
-      if (it) return doi(() => to.classList.toggle(b, bat));
       n.classList.add('dang');
       boi(b, 0, 100, 340);
-      if (b === 'le' && bat) to.classList.add('do-le');
+      if (b === 'le') to.classList.add('do-le');
       await ngu(400);
-      if (l === luot) doi(() => to.classList.toggle(b, bat));
-      await ngu(b === 'le' && bat ? 900 : 420);
+      if (l === luot) doi(() => to.classList.add(b));
+      await ngu(b === 'le' ? 900 : 420);
       boi(b, 100, 0, 1);
       to.classList.remove('do-le');
       n.classList.remove('dang');
@@ -550,48 +1003,114 @@ footer{background:var(--dam);color:#d3e0ff;font-size:15px}footer p+p{margin-top:
       dat(false);
       const l = luot; chay = true; veTrangThai();
       to.classList.remove('ve'); void to.offsetWidth; to.classList.add('ve');
-      await ngu(2300);
-      for (const b of ten) { if (l !== luot) return; await motBuoc(b, true, l); }
+      await ngu(1350);
+      for (const b of ten) { if (l !== luot) return; await motBuoc(b, l); }
       if (l === luot) { chay = false; veTrangThai(); }
     };
-    cau.forEach(c => c.addEventListener('click', () => { luot++; chay = false; motBuoc(c.dataset.b, !co(c.dataset.b), luot); }));
+    cau.forEach(c => c.addEventListener('click', () => { luot++; chay = false; doi(() => to.classList.toggle(c.dataset.b)); }));
     xem.forEach(x => x.addEventListener('click', () => dat(x.dataset.xem === 'sau')));
     if (!it) {
       lai.hidden = false;
       lai.addEventListener('click', () => { if (chay) { luot++; chay = false; veTrangThai(); } else phat(); });
       dat(false);
-      khiThay($('.giay', lam), phat, .35);
+      const banDau = luot;
+      khiThay($('.giay', lam), () => { if (luot === banDau) phat(); }, .35);
     } else veTrangThai();
   }
 
-  // Đèn soi trên ảnh chụp app: chạy qua ba bước một lần, sau đó theo tay người xem.
-  {
-    const den = $('.den'), nut = $$('.buoc button');
-    let tuChay = true;
-    const soi = n => {
-      nut.forEach(x => x.classList.toggle('dang', x === n));
-      den.style.opacity = n ? 1 : 0;
-      if (n) [den.style.left, den.style.top, den.style.width, den.style.height] = n.dataset.den.split(' ').map(v => v + '%');
-    };
-    nut.forEach(n => ['click', 'pointerenter', 'focus'].forEach(k => n.addEventListener(k, e => { if (k === 'pointerenter' && e.pointerType === 'touch') return; tuChay = false; soi(n); })));
-    $('.buoc').addEventListener('pointerleave', () => { if (!$('.buoc').contains(document.activeElement)) soi(null); });
-    if (!it && $('.man').offsetWidth) khiThay($('.man'), async () => { for (const n of [...nut, null]) { if (!tuChay) return; soi(n); await ngu(1700); } });
+  // Chỉ kích hoạt chuyển động khi người xem đến đúng phần.
+  if (!it) {
+    $$('main section').forEach(section => khiThay(section, () => section.classList.add('den-trang'), .12));
   }
 
-  // Thanh kéo trước và sau.
+  // Chọn bước để soi vùng tương ứng trên ảnh chụp ứng dụng.
   {
-    const keo = $('.keo'), o = $('input', keo), dat = v => keo.style.setProperty('--x', v + '%');
-    let cham = false;
-    o.addEventListener('input', () => { cham = true; dat(o.value); });
-    if (!it) { dat(100); khiThay(keo, () => {
-      const dau = performance.now();
+    const den = $('.den'), nut = $$('[data-den]');
+    const soi = n => {
+      nut.forEach(x => {
+        x.classList.toggle('dang', x === n);
+        x.setAttribute('aria-pressed', String(x === n));
+      });
+      [den.style.left, den.style.top, den.style.width, den.style.height] = n.dataset.den.split(' ').map(v => v + '%');
+      den.style.opacity = 1;
+    };
+    let tuChay = !it;
+    nut.forEach(n => n.addEventListener('click', () => {
+      tuChay = false;
+      soi(n);
+    }));
+    soi(nut[0]);
+    if (!it) khiThay($('.man'), async () => {
+      for (const n of nut.slice(1)) {
+        await ngu(2050);
+        if (!tuChay) return;
+        soi(n);
+      }
+    });
+    const hop = $('#xem-anh');
+    $('.phong-to').addEventListener('click', () => {
+      hop.showModal();
+      const o = $('div', hop);
+      const [x,y,w,h] = $('.buoc .dang').dataset.den.split(' ').map(Number);
+      o.scrollLeft = (x + w / 2) * o.scrollWidth / 100 - o.clientWidth / 2;
+      o.scrollTop = (y + h / 2) * o.scrollHeight / 100 - o.clientHeight / 2;
+      tuChay = false;
+    });
+    hop.addEventListener('click', e => { if (e.target === hop) hop.close(); });
+  }
+
+  // Một thanh trượt điều khiển cả ba cách xem.
+  {
+    const keo = $('.keo'), o = $('input', keo), nut = $$('[data-vi-tri]');
+    let luot = 0;
+    const dat = v => {
+      o.value = v;
+      keo.style.setProperty('--x', o.value + '%');
+      const bien = o.value === '0' || o.value === '100';
+      if (bien) keo.dataset.bien = o.value;
+      else delete keo.dataset.bien;
+      nut.forEach(n => n.setAttribute('aria-pressed', String(n.dataset.viTri === (bien ? o.value : '50'))));
+      o.setAttribute('aria-valuetext', o.value + '% bản gốc, ' + (100 - Number(o.value)) + '% đã chỉnh');
+    };
+    const truot = (den, dai) => {
+      const tu = Number(o.value), dau = performance.now(), ma = ++luot;
+      if (it || tu === den) return dat(den);
       requestAnimationFrame(function buoc(t) {
-        if (cham) return;
-        const k = Math.min(1, Math.max(0, (t - dau) / 1300)), v = 100 - 50 * (1 - (1 - k) ** 3);
-        dat(v); o.value = v;
+        if (ma !== luot) return;
+        const k = Math.min(1, Math.max(0, (t - dau) / dai));
+        dat(den + (tu - den) * (1 - k) ** 3);
         if (k < 1) requestAnimationFrame(buoc);
       });
-    }, .4); }
+    };
+    o.addEventListener('pointerdown', () => luot++);
+    o.addEventListener('input', () => { luot++; dat(o.value); });
+    nut.forEach(n => n.addEventListener('click', () => truot(Number(n.dataset.viTri), 420)));
+    dat(o.value);
+    if (!it) khiThay(keo, () => {
+      if (luot) return;
+      dat(94);
+      truot(50, 1200);
+    }, .32);
+  }
+
+  // Khi thiếu JavaScript, cả ba hồ sơ vẫn đọc được.
+  {
+    const nhom = $('.ho-so'), nut = $$('.phan-loai button');
+    const chon = n => nut.forEach(x => {
+      x.setAttribute('aria-pressed', String(x === n));
+      document.getElementById(x.getAttribute('aria-controls')).hidden = x !== n;
+    });
+    nut.forEach(n => n.addEventListener('click', () => chon(n)));
+    chon(nut[0]);
+    nhom.classList.add('san-sang');
+  }
+
+  {
+    const nut = $$('[data-goi]');
+    nut.forEach(n => n.addEventListener('click', () => {
+      $('.cach-cai').dataset.loai = n.dataset.goi;
+      nut.forEach(x => x.setAttribute('aria-pressed', String(x === n)));
+    }));
   }
 }
 </script>
